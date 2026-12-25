@@ -1,0 +1,27 @@
+{
+  "title": "Critical size of a liquid magnet of europium atoms",
+  "description": "<p>A condensate of europium atoms without magnetic field is a liquid magnet. We study its ground state in a trap when the number of atoms grows, in the Gross-Pitaevskii model, with the magnetic forces between the atoms, of length a<sub>d</sub>, and with a contact force between their spins, of length b. The spins of such a magnet are never all parallel, in any trap and in any constant magnetic field, while by a theorem of Brown and its extensions the spins of a small solid ellipsoid are parallel. For b &ge; a<sub>d</sub> there is no magnetism at any size. For 0 &lt; b &lt; a<sub>d</sub> a small round cloud is not magnetic, and at a critical size it gives birth to a vortex of magnetization. This size is given by an eigenvalue, which we locate between the minimum and the mean value of a simple function. Among the states with total angular momentum 0 the transition is exactly there, and it is continuous. We find an explicit formula for it when b is close to a<sub>d</sub>. For very small clouds we compute exactly the slope of the line where the magnetism is lost, and the magnetization goes to 0 there through superpositions of spins up and down. A large cloud behaves as a gas with scattering length a &minus; a<sub>d</sub>, and its total magnetization per atom tends to 0. For europium, with the constants used in the analysis of the experiments in Tokyo, the critical number is about 6800 atoms. If the gas starts in the state |0&rang;, then a vortex starts to grow in a few milliseconds.</p><p>This record contains the paper and the Python programs.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Claude 5.6"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "europium",
+    "Bose-Einstein condensate",
+    "spinor gas",
+    "dipolar interactions",
+    "micromagnetics",
+    "Brown's theorem",
+    "spin vortex",
+    "Einstein-de Haas effect",
+    "Gross-Pitaevskii equation"
+  ]
+}
