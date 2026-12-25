@@ -1,0 +1,10 @@
+b 55 N   5000   energy 5.02418 spin 5.750 circulation 0.002 radial 0.031   even: energy 5.02419 (0.00 Hz higher) spin 5.756 circulation 1.8e-16 radial 0.031
+b 55 N  10000   energy 6.34873 spin 5.204 circulation 0.012 radial 0.064   even: energy 6.35000 (0.14 Hz higher) spin 5.197 circulation 2.9e-15 radial 0.067
+b 55 N  20000   energy 8.00985 spin 4.439 circulation 0.065 radial 0.086   even: energy 8.01245 (0.29 Hz higher) spin 4.466 circulation 6.6e-15 radial 0.092
+b 55 N  50000   energy 10.78341 spin 3.010 circulation 0.381 radial 0.075   even: energy 10.82806 (4.91 Hz higher) spin 3.122 circulation 3.1e-12 radial 0.123
+b 55 N 100000   energy 13.48290 spin 2.114 circulation 0.518 radial 0.064   even: energy 13.56625 (9.17 Hz higher) spin 2.106 circulation 2.5e-01 radial 0.138
+b 0 N   5000   energy 5.03166 spin 5.848 circulation 0.000 radial 0.026   even: energy 5.03166 (-0.00 Hz higher) spin 5.848 circulation 1.7e-17 radial 0.026
+b 0 N  10000   energy 6.38841 spin 5.334 circulation 0.120 radial 0.042   even: energy 6.40409 (1.72 Hz higher) spin 5.545 circulation 1.1e-16 radial 0.072
+b 0 N  20000   energy 8.06127 spin 4.441 circulation 0.349 radial 0.037   even: energy 8.15372 (10.17 Hz higher) spin 4.924 circulation 4.4e-15 radial 0.155
+b 0 N  50000   energy 10.82071 spin 3.026 circulation 0.598 radial 0.034   even: energy 11.05694 (25.99 Hz higher) spin 3.230 circulation 2.9e-01 radial 0.152
+b 0 N 100000   energy 13.51376 spin 2.124 circulation 0.686 radial 0.038   even: energy 13.78862 (30.24 Hz higher) spin 2.192 circulation 4.1e-01 radial 0.142

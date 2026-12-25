@@ -1,0 +1,6 @@
+N  10000 b 55: root mean square radius 2.3292, without spin 2.6576, difference 12.35 percent
+N  10000 b 0: root mean square radius 2.4002, without spin 2.6576, difference 9.68 percent
+N  50000 b 55: root mean square radius 3.1438, without spin 3.6338, difference 13.49 percent
+N  50000 b 0: root mean square radius 3.1797, without spin 3.6338, difference 12.50 percent
+N 100000 b 55: root mean square radius 3.5918, without spin 4.1671, difference 13.81 percent
+N 100000 b 0: root mean square radius 3.6174, without spin 4.1671, difference 13.19 percent

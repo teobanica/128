@@ -1,0 +1,67 @@
+flower, unmagnetized cloud and vortex with equal energies: x = 2.2114  b/ad = 0.0934
+flower/unmagnetized x 0.010 b 0.00137  b/x 0.13702
+flower/unmagnetized x 0.020 b 0.00271  b/x 0.13526
+flower/unmagnetized x 0.050 b 0.00651  b/x 0.13030
+flower/unmagnetized x 0.100 b 0.01229  b/x 0.12295
+flower/unmagnetized x 0.200 b 0.02217  b/x 0.11087
+flower/unmagnetized x 0.300 b 0.03039  b/x 0.10129
+flower/unmagnetized x 0.500 b 0.04345  b/x 0.08689
+flower/unmagnetized x 0.700 b 0.05354  b/x 0.07648
+flower/unmagnetized x 1.000 b 0.06524  b/x 0.06524
+flower/unmagnetized x 1.300 b 0.07431  b/x 0.05716
+flower/unmagnetized x 1.600 b 0.08168  b/x 0.05105
+flower/unmagnetized x 1.900 b 0.08785  b/x 0.04624
+flower/unmagnetized x 2.100 b 0.09148  b/x 0.04356
+flower/unmagnetized x 2.211 b 0.09335  b/x 0.04221
+unmagnetized/vortex x 2.211 b 0.09335
+unmagnetized/vortex x 2.400 b 0.16059
+unmagnetized/vortex x 2.700 b 0.24838
+unmagnetized/vortex x 3.000 b 0.31881
+unmagnetized/vortex x 3.500 b 0.40971
+unmagnetized/vortex x 4.000 b 0.47821
+unmagnetized/vortex x 5.000 b 0.57477
+unmagnetized/vortex x 6.000 b 0.63973
+unmagnetized/vortex x 8.000 b 0.72195
+unmagnetized/vortex x 10.000 b 0.77209
+unmagnetized/vortex x 14.000 b 0.83056
+unmagnetized/vortex x 20.000 b 0.87575
+unmagnetized/vortex x 30.000 b 0.91225
+unmagnetized/vortex x 40.000 b 0.93126
+unmagnetized/vortex x 60.000 b 0.95111
+unmagnetized/vortex x 100.000 b 0.96803
+unmagnetized/vortex x 150.000 b 0.97711
+unmagnetized/vortex x 200.000 b 0.98191
+unmagnetized/vortex x 300.000 b 0.98701
+flower/vortex x 2.211 b 0.09335
+flower/vortex x 2.400 b 0.09378
+flower/vortex x 2.600 b 0.08911
+flower/vortex x 2.800 b 0.08006
+flower/vortex x 3.000 b 0.06733
+flower/vortex x 3.300 b 0.04241
+flower/vortex x 3.600 b 0.01158
+flower/vortex x 4.000 b -0.03721
+flower/vortex x 4.500 b -0.10871
+flower/vortex x 5.000 b -0.19044
+flower/vortex x 5.500 b -0.28161
+flower/vortex x 6.000 b -0.38194
+flower/vortex x 6.500 b -0.49152
+flower/vortex x 7.000 b -0.61071
+flower/vortex at b = 0: x = 3.7014
+b 0.300 xc 2.9136  x/xc 1.02  E-E0 -4.937e-05  (E-E0)/(x/xc-1)^2 -0.1234  int M^2/int rho^2 0.0195  longitudinal 5.1e-19
+b 0.300 xc 2.9136  x/xc 1.05  E-E0 -2.980e-04  (E-E0)/(x/xc-1)^2 -0.1192  int M^2/int rho^2 0.0471  longitudinal 2.7e-19
+b 0.300 xc 2.9136  x/xc 1.10  E-E0 -1.126e-03  (E-E0)/(x/xc-1)^2 -0.1126  int M^2/int rho^2 0.0894  longitudinal 4.1e-18
+b 0.300 xc 2.9136  x/xc 1.20  E-E0 -4.049e-03  (E-E0)/(x/xc-1)^2 -0.1012  int M^2/int rho^2 0.1621  longitudinal 2.9e-19
+b 0.300 xc 2.9136  x/xc 1.50  E-E0 -1.921e-02  (E-E0)/(x/xc-1)^2 -0.0768  int M^2/int rho^2 0.3168  longitudinal 2.0e-18
+b 0.300 xc 2.9136  x/xc 2.00  E-E0 -5.361e-02  (E-E0)/(x/xc-1)^2 -0.0536  int M^2/int rho^2 0.4651  longitudinal 5.9e-19
+b 0.600 xc 5.3471  x/xc 1.02  E-E0 -3.994e-05  (E-E0)/(x/xc-1)^2 -0.0999  int M^2/int rho^2 0.0184  longitudinal 1.4e-17
+b 0.600 xc 5.3471  x/xc 1.05  E-E0 -2.410e-04  (E-E0)/(x/xc-1)^2 -0.0964  int M^2/int rho^2 0.0445  longitudinal 9.1e-18
+b 0.600 xc 5.3471  x/xc 1.10  E-E0 -9.100e-04  (E-E0)/(x/xc-1)^2 -0.0910  int M^2/int rho^2 0.0845  longitudinal 1.4e-18
+b 0.600 xc 5.3471  x/xc 1.20  E-E0 -3.267e-03  (E-E0)/(x/xc-1)^2 -0.0817  int M^2/int rho^2 0.1535  longitudinal 3.2e-18
+b 0.600 xc 5.3471  x/xc 1.50  E-E0 -1.545e-02  (E-E0)/(x/xc-1)^2 -0.0618  int M^2/int rho^2 0.3012  longitudinal 9.3e-19
+b 0.600 xc 5.3471  x/xc 2.00  E-E0 -4.293e-02  (E-E0)/(x/xc-1)^2 -0.0429  int M^2/int rho^2 0.4448  longitudinal 2.9e-17
+b 0.917 xc 31.8739  x/xc 1.02  E-E0 -1.837e-05  (E-E0)/(x/xc-1)^2 -0.0459  int M^2/int rho^2 0.0157  longitudinal 8.8e-17
+b 0.917 xc 31.8739  x/xc 1.05  E-E0 -1.108e-04  (E-E0)/(x/xc-1)^2 -0.0443  int M^2/int rho^2 0.0382  longitudinal 7.9e-18
+b 0.917 xc 31.8739  x/xc 1.10  E-E0 -4.186e-04  (E-E0)/(x/xc-1)^2 -0.0419  int M^2/int rho^2 0.0727  longitudinal 2.9e-17
+b 0.917 xc 31.8739  x/xc 1.20  E-E0 -1.504e-03  (E-E0)/(x/xc-1)^2 -0.0376  int M^2/int rho^2 0.1330  longitudinal 2.1e-17
+b 0.917 xc 31.8739  x/xc 1.50  E-E0 -7.118e-03  (E-E0)/(x/xc-1)^2 -0.0285  int M^2/int rho^2 0.2652  longitudinal 3.8e-17
+b 0.917 xc 31.8739  x/xc 2.00  E-E0 -1.981e-02  (E-E0)/(x/xc-1)^2 -0.0198  int M^2/int rho^2 0.3987  longitudinal 1.1e-16

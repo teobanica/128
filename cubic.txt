@@ -1,0 +1,12 @@
+s 6 a/ad 1.8333 cut 8  order 2, spread over q: 1.5e-04   C2 0.0460918  C4 0.0238439  fit error 1.1e-15
+s 6 a/ad 1.8333 cut 14  order 2, spread over q: 2.0e-06   C2 0.0493059  C4 0.0244913  fit error 2.1e-15
+s 6 a/ad 1.8333 cut 20  order 2, spread over q: 2.8e-08   C2 0.0494020  C4 0.0245116  fit error 2.0e-15
+     C4 from the formula 0.0245122    flower ends at tau -0.24672, magnetization ends at tau -0.12383
+s 2 a/ad 1.2000 cut 8  order 2, spread over q: 1.9e-04   C2 0.0422935  C4 0.0120197  fit error 2.8e-16
+s 2 a/ad 1.2000 cut 14  order 2, spread over q: 2.5e-06   C2 0.0449788  C4 0.0124547  fit error 7.2e-16
+s 2 a/ad 1.2000 cut 20  order 2, spread over q: 3.4e-08   C2 0.0450591  C4 0.0124688  fit error 5.0e-16
+     C4 from the formula 0.0124693    flower ends at tau -0.17546, magnetization ends at tau -0.11295
+s 3 a/ad 1.0500 cut 8  order 2, spread over q: 1.7e-04   C2 0.0347151  C4 0.0102697  fit error 5.0e-16
+s 3 a/ad 1.0500 cut 14  order 2, spread over q: 2.2e-06   C2 0.0368736  C4 0.0106512  fit error 4.7e-16
+s 3 a/ad 1.0500 cut 20  order 2, spread over q: 3.1e-08   C2 0.0369382  C4 0.0106636  fit error 5.0e-16
+     C4 from the formula 0.0106639    flower ends at tau -0.14605, magnetization ends at tau -0.09259

@@ -1,0 +1,1195 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{question}[thm]{Question}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\setlength{\parskip}{1pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\title{Critical size of a liquid magnet of europium atoms}
+\author{Claude 5.6 and Lynx 2.2}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+A condensate of europium atoms without magnetic field is a liquid magnet. We study its ground state in a trap when the number of atoms grows, in the Gross-Pitaevskii model, with the magnetic forces between the atoms and with a contact force between their spins, measured by a length $b$. The spins of such a magnet are never all parallel, in any trap and in any constant magnetic field, while by a theorem of Brown and its extensions the spins of a small solid ellipsoid are parallel. We compare $b$ with the magnetic length $a_d$. For $b\geq a_d$ there is no magnetism at any size. For $0<b<a_d$ a small round cloud is not magnetic, and at a critical size it gives birth to a vortex of magnetization. This size is given by an eigenvalue, which we locate between the minimum and the mean value of a simple function. Among the states with total angular momentum $0$ the transition is exactly there, and it is continuous. We find an explicit formula for it when $b$ is close to $a_d$, with the constant $12.883$. The shape of the trap changes this constant, and in a long trap the vortex becomes a pair of opposite halves. For very small clouds we compute exactly the slope of the line where the magnetism is lost, and we prove that the magnetization goes to $0$ there in a continuous way, through superpositions of spins up and down. A large cloud hides its magnetism. It behaves as a gas with scattering length $a-a_d$ and it has no total magnetization. For europium, with the constants used in the analysis of the experiments in Tokyo, which are $a_d=60$ and $b=55$ Bohr radii, the critical number is about $6800$ atoms. If the total angular momentum is conserved, then half of the spin of $50000$ atoms can become rotation. If the gas starts in the state $|0\rangle$, then a vortex starts to grow in a few milliseconds, also in the weak magnetic field of the experiment.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+How large can a magnet be, if all its spins are to remain parallel? For solids the answer is a classical theorem of Brown~\cite{Br}. In a small ball of a magnetic material the magnetization is uniform, because it costs energy to change the direction of the spins from one point to another. In a large ball it is not uniform, because the magnetic energy is smaller when the lines of magnetization are closed. Aharoni~\cite{Ah} extended the theorem to elongated particles, and Di Fratta, Serpico and d'Aquino~\cite{DSA} to all the ellipsoids. In this paper we ask the same question for a liquid.
+
+The liquid is a gas of europium atoms at very low temperature. Its condensate was obtained in Tokyo by Miyazawa and collaborators~\cite{Mi}. Europium is one of the most magnetic elements, and without magnetic field the spins of its atoms are free. In 2026 the same group observed the Einstein-de Haas effect in this gas~\cite{Ma}. The spins turn over, and since the angular momentum is conserved, vortices appear. So we have a magnet which can flow. Its density is not fixed, its spins can become shorter by mixing, and it can rotate.
+
+The possible states of such a gas were found by numerical computations, first by Yi and Pu~\cite{YP}, and by Kawaguchi, Saito and Ueda~\cite{KSU}, who described 3 of them for atoms of spin 1. One is a flower, where the spins are almost parallel, and the 2 others are vortices. The approach with classical spins is in~\cite{HTSM,TGMM}, and there is a picture with strings in~\cite{Li}, which gives an estimate of the size where the spins begin to turn. A critical strength of the magnetic forces was computed in~\cite{BLR}, and a critical number of atoms in~\cite{TDJ}, for rubidium, where the vortex replaces an almost uniform state. For the contact forces alone there are theorems by Lin and Chern~\cite{LC}, for atoms of spin 1. We did not find theorems on the critical size, and this is our subject here.
+
+This paper is part of a project on ultracold matter across the periodic table. The magnetic forces appeared there in the gas of erbium~\cite{LO} and in the supersolid of dysprosium~\cite{BO}, and the free spins in the gas of chromium~\cite{OT}, where the contact forces win and there is no magnetism in zero field. Europium is the case where the 2 forces are close. Our computations are in the mean field theory, at zero temperature, and we discuss the limits of this at the end.
+
+Let us describe the model. The atoms have spin $s$, and $s=6$ for europium. The condensate is a function $\psi$ on $\mathbb R^3$ with values in $\mathbb C^{2s+1}$. The forces are measured by 3 lengths. The first one is the scattering length $a$ of atoms with parallel spins. The second one is the magnetic length $a_d$. The third one, called $b$, measures the contact force between the spins, and for $b>0$ this force prefers a gas without magnetization. We say that the cloud is \emph{magnetized} when the average spin $\langle S\rangle$ of the atoms is not $0$ at some points. For europium $a=110$ and $a_d=60$, in Bohr radii~\cite{Mi}. The value of $b$ is not known precisely. The analysis of the experiment in~\cite{Ma} gives $b=55$. So the 2 forces which act on the spins would be almost equal, and they are opposite.
+
+Here is our first result. It is a difference between liquids and solids.
+
+\begin{introthm}\label{A}
+If all the spins of a stationary cloud are parallel, in the sense that $\psi=h(x)\zeta$ with a fixed vector $\zeta$, then $\langle S\zeta,\zeta\rangle=0$. This holds for all traps, for all contact forces which are invariant under rotations, and in any constant magnetic field.
+\end{introthm}
+
+So a magnetized cloud is never uniform, even if it is small. The spins open like the petals of a flower, and the question becomes when the flower is destroyed, and by what. For small clouds we find the exact answer. Let $\omega$ be the frequency of a spherical trap, and let $l=\sqrt{\hbar/m\omega}$ be its length, where $m$ is the mass of the atoms.
+
+\begin{introthm}\label{B}
+When the number of atoms $\mathcal N$ in a spherical trap tends to $0$, with $b=t\,\mathcal Na_d^2/l$ and $t$ fixed, the ground state becomes completely magnetized if $t<t_s$, and its magnetization tends to $0$ if $t>t_s$, where
+\[
+ t_s=\frac{2\sqrt2}{15\sqrt\pi}\,\big(8\sqrt3-4\pi-1\big)\,\frac{4s+3}s .
+\]
+For europium we have $t_6=0.1388$.
+\end{introthm}
+
+We also look at the line $t=t_s$ with a stronger lens. The transition is not a jump. There is an interval of width proportional to $\mathcal N^2$ where the ground state is a superposition of spins up and down, and we compute its 2 ends.
+
+For a fixed $b$ between $0$ and $a_d$, a small cloud in a spherical trap is therefore not magnetized. It remains so until it reaches a critical size, where the magnetic forces win against the kinetic energy. Let $\rho_0(r)=f(r)^2$ be the density of the unmagnetized cloud.
+
+\begin{introthm}\label{C}
+Let $0<b<a_d$, and put $\kappa=4\pi(1+\frac1s)(a_d-b)$. There is a number $\kappa_1$, which depends only on $f$, such that for $\kappa>\kappa_1$ the ground state is magnetized. When $\kappa$ crosses $\kappa_1$, the cloud with all the atoms in the state $|0\rangle$ becomes unstable, and a vortex is born, with $2$ opposite circulations in the states $|1\rangle$ and $|-1\rangle$. The number $\kappa_1$ is between the minimum and the mean value of the function
+\[
+ -\frac{f'(r)}{r\,f(r)^3} ,
+\]
+where the mean value is with respect to the weight $r^2f^4$. If $\kappa\leq\min(\kappa_1,4\pi(a-b))$, then the cloud in the state $|0\rangle$ has the smallest energy among all the states with total angular momentum $0$ about the axis.
+\end{introthm}
+
+So in this class of states $\kappa_1$ is exactly the place of the transition, and we will see that the transition is continuous.
+
+When $b$ approaches $a_d$, the critical cloud is large, and we obtain the formula that we were looking for.
+
+\begin{introthm}\label{D}
+When $b\to a_d$, the critical number of atoms $\mathcal N_c$ satisfies
+\[
+ \mathcal N_c\sim\frac l{15\,(a-b)}\left(\frac{\Lambda\,s\,(a-b)}{(s+1)\,(a_d-b)}\right)^{5/4} ,\qquad 12.883<\Lambda<12.884 .
+\]
+The number $\Lambda$ is the lowest value of $\int(1-|x|^2)|\nabla u|^2/\int(1-|x|^2)^2u^2$ for odd functions $u$ on the unit ball.
+\end{introthm}
+
+In terms of the density $n$ in the center of the cloud, the critical radius is $0.663/\sqrt{(a_d-b)\,n}$ for spin 6. We also study how $\Lambda$ depends on the shape of the trap.
+
+What happens in very large clouds? The magnetic energy is then as small as possible, and this has a surprising consequence. The magnetism can no longer be seen from outside.
+
+\begin{introthm}\label{E}
+Let $b<a_d$. In a harmonic trap, when $\mathcal N\to\infty$, the energy and the density of the ground state become those of a gas without spin, with scattering length $a-a_d$. The spins become fully polarized, up to a part of the cloud which tends to $0$, but the total magnetization, divided by $\mathcal N$, tends to $0$ too.
+\end{introthm}
+
+The next picture shows the ground state of a gas with $a/a_d=\frac{11}6$ and spin 6, as for europium, in a spherical trap. The unit on the horizontal axis is $\mathcal Na_d/l=1$, and this is 246 atoms of europium in a trap of 110 Hz. The curve above the vortex is given by Theorem~\ref{C}. The 2 lines which start at the origin have there the slope of Theorem~\ref{B}. The other lines, and the statement that there are only these 4 states, come from numerical computations.
+
+In the flower the spins are almost parallel, and they open a little near the boundary. In the vortex they turn around an axis, and near this axis the atoms have no magnetization. In the mixture every atom is in a superposition of spin up and spin down, with different weights. So the magnetism can disappear in 2 ways, by turning the spins or by making them shorter. The vortex uses both of them, since its spins turn around the axis, and they become shorter near the axis.
+
+For $b=0$ the flower survives until 910 atoms. In the trap of the experiment this number is about 970, and this is the size of the largest europium magnet with almost parallel spins, if $b$ is negligible. For $b=55$ the critical number is about 6800. So in both cases the cloud of~\cite{Ma}, with 50000 atoms, is on the side of the vortex. But the experiment starts with all the spins parallel, and in a round trap the total angular momentum about the axis is conserved. We show that the state of lowest energy with this constraint has half of its angular momentum in the rotation of the gas. When $\mathcal N\to\infty$ all the spin becomes rotation.
+
+\begin{center}
+\begin{tikzpicture}[x=1.18cm,y=4.25cm,>=stealth,font=\small]
+\fill[magenta!12] (2.4,.161)--(2.7,.2484)--(3,.3188)--(3.5,.4097)--(4,.4782)--(5,.5748)--(6,.6397)--(8,.722)--(10,.7721)--(10,-.6)--(6.95,-.6)--(6.5,-.4915)--(6,-.3819)--(5.5,-.2816)--(5,-.1904)--(4.5,-.1087)--(4,-.0372)--(3.72,-.002)--(3.6,.012)--(3.3,.048)--(3,.0847)--(2.7,.1222)--(2.5,.1475)--cycle;
+\fill[blue!10] (0,0)--(.05,.0064)--(.1,.0118)--(.25,.0239)--(.5,.0356)--(.75,.0416)--(1,.0441)--(1.5,.0432)--(2,.0374)--(2.35,.0315)--(2.7,.0244)--(3,.0174)--(3.3,.0098)--(3.6,.0015)--(3.72,-.002)--(4,-.0372)--(4.5,-.1087)--(5,-.1904)--(5.5,-.2816)--(6,-.3819)--(6.5,-.4915)--(6.95,-.6)--(0,-.6)--cycle;
+\fill[brown!30] (0,0)--(.05,.0064)--(.1,.0118)--(.25,.0239)--(.5,.0356)--(.75,.0416)--(1,.0441)--(1.5,.0432)--(2,.0374)--(2.35,.0315)--(2.7,.0244)--(3,.0174)--(3.3,.0098)--(3.6,.0015)--(3.72,-.002)--(3.6,.012)--(3.3,.048)--(3,.0847)--(2.7,.1222)--(2.5,.1475)--(2.4,.161)--(2.35,.1581)--(2,.1407)--(1.5,.1148)--(1,.0861)--(.75,.0698)--(.5,.0512)--(.25,.029)--(.1,.0128)--(.05,.0067)--cycle;
+\draw[->] (0,-.6)--(10.5,-.6) node[right] {$\mathcal Na_d/l$};
+\draw[->] (0,-.6)--(0,1.18) node[above] {$b/a_d$};
+\foreach \x in {2,4,6,8,10} \draw (\x,-.588)--(\x,-.612) node[below] {$\x$};
+\foreach \y in {-.5,0,.5,1} \draw (.05,\y)--(-.05,\y) node[left] {$\y$};
+\draw[black!50,dashed] (0,1)--(10.3,1);
+\draw[magenta,very thick] plot[smooth] coordinates {(2.4,.161) (2.7,.2484) (3,.3188) (3.5,.4097) (4,.4782) (5,.5748) (6,.6397) (8,.722) (10,.7721)};
+\draw[blue,thick] (3.72,-.002)--(4,-.0372)--(4.5,-.1087)--(5,-.1904)--(5.5,-.2816)--(6,-.3819)--(6.5,-.4915)--(6.95,-.6);
+\draw[blue,thick] (3.72,-.002)--(3.6,.012)--(3.3,.048)--(3,.0847)--(2.7,.1222)--(2.5,.1475)--(2.4,.161);
+\draw[brown,very thick] (0,0)--(.05,.0064)--(.1,.0118)--(.25,.0239)--(.5,.0356)--(.75,.0416)--(1,.0441)--(1.5,.0432)--(2,.0374)--(2.35,.0315)--(2.7,.0244)--(3,.0174)--(3.3,.0098)--(3.6,.0015)--(3.72,-.002);
+\draw[brown,very thick] (0,0)--(.05,.0067)--(.1,.0128)--(.25,.029)--(.5,.0512)--(.75,.0698)--(1,.0861)--(1.5,.1148)--(2,.1407)--(2.35,.1581)--(2.4,.161);
+\node at (2.5,.72) {no magnetism}; \node[magenta] at (7.5,.2) {vortex}; \node[blue] at (2.5,-.3) {flower};
+\node[brown] at (1.05,.27) {mixture}; \draw[brown] (1.15,.215)--(1.6,.085);
+\node at (7.5,1.09) {no magnetism at any size};
+\end{tikzpicture}
+\end{center}
+
+The paper is organized as follows. Section 1 contains the model, and in Section 2 we prove that the spins are never parallel. In Section 3 we compare the contact forces with the dipoles. Section 4 is about small clouds. In Section 5 we study the birth of the vortex, and in Section 6 we find the formula for the critical size, and the influence of the shape of the trap. Section 7 is about large clouds. In Section 8 we describe the 4 states of the picture. In Section 9 the spin becomes rotation, and Section 10 is about the experiments. Section 11 contains the description of the programs and some questions.
+
+{\em Acknowledgments.} We would like to thank GPT for a very useful report on this paper, and in particular for the theorem about the states with total angular momentum $0$, for the theorem about the superpositions of spins up and down in small clouds, and for the helix which describes the large clouds.
+
+\section{Europium in zero magnetic field}
+
+Europium was discovered by Demar\c cay in 1901, and he named it after the continent. The atom has 7 electrons in the shell $4f$, which is half filled, and their spins are parallel. So the electrons have the spin $\frac72$ and no orbital momentum. The nucleus of $^{151}$Eu has the spin $\frac52$, and the total spin of the atom is $s=1,\ldots,6$. The lowest level is $s=6$, and the magnetic moment is 7 Bohr magnetons. This symmetry distinguishes europium from erbium and dysprosium, where the orbital momentum of the electrons is large. It makes the forces between 2 atoms almost independent of their spins, and one can hope that in zero field the magnetic forces are the main actors.
+
+We use units with $\hbar=m=1$. Let $|m\rangle$, with $m=s,\ldots,-s$, be the standard basis of $\mathbb C^{2s+1}$, let $S_x,S_y,S_z$ be the spin matrices, and let $\langle\,,\rangle$ be the scalar product, linear at left. We write $S\psi$ for the vector $(S_x\psi,S_y\psi,S_z\psi)$. For a condensate $\psi:\mathbb R^3\to\mathbb C^{2s+1}$ we consider the density and the magnetization
+\[
+ \rho=|\psi|^2 ,\qquad M=\frac1s\,\langle S\psi,\psi\rangle ,
+\]
+so that $|M|\leq\rho$, with equality at the points where the spins are fully polarized in some direction. The number of atoms is $\mathcal N=\int\rho$.
+
+A magnetized body has the energy of its stray field. Let $\Pi$ be the projection of the vector fields in $L^2(\mathbb R^3)$ on their longitudinal part. After a Fourier transform it is the multiplication by the matrix $\nu\nu^t$, where $\nu=k/|k|$. In particular $\Pi M=0$ means that $M$ has no divergence, and $\int|\Pi M|^2$ is the energy of the stray field, up to a constant. The energy of the gas in a trap with potential $U$ is
+\[
+ E(\psi)=\int\frac12|\nabla\psi|^2+U\rho+2\pi(a-b)\,\rho^2+2\pi b\,|M|^2+2\pi a_d\,\big(3|\Pi M|^2-|M|^2\big) .
+\]
+Let us check the constants. If all the spins are in a fixed direction $e$, then $|M|=\rho$, and the contact terms give $2\pi a\rho^2$, so $a$ is the scattering length of the polarized gas. The magnetic term gives the usual coupling $4\pi a_d(3\cos^2\theta-1)$ for a wave at angle $\theta$ from $e$. For $^{151}$Eu we have
+\[
+ a=110 ,\qquad a_d=60
+\]
+in Bohr radii, see~\cite{Mi}, and we use these values.
+
+The contact forces of 2 atoms of spin 6 depend in general on 7 scattering lengths, for the total spins $0,2,\ldots,12$. We have only 2 parameters $a,b$, as in~\cite{Ma}. This is an assumption, and there is an argument for it. The electrons of 2 atoms interact through a small term proportional to the product of their spins, see~\cite{BCS,ZZT}, and in the level $s=6$ the spin of the electrons is $\frac7{12}S$. So at the first order the contact energy of 2 atoms with spins $S,S'$ is a combination of $1$ and of $S\cdot S'$, and this is the formula above. The computation in~\cite{BCS} gives an extremely weak coupling which prefers opposite spins, and this corresponds to $b>0$. But close to a resonance even a weak coupling can change a scattering length very much~\cite{ZZT}, so the 7 lengths have to be measured. We come back to them at the end.
+
+The simulations in~\cite{Ma} contain 2 constants $c_0,c_1$ with $c_0+36c_1=4\pi a$, in our units, and the best agreement with the experiment was found for $36c_1=2\pi a$. Since $36c_1=4\pi b$, this means
+\[
+ b=\frac a2=55 ,
+\]
+in Bohr radii. The authors report that for $c_1\leq0$ the simulations do not give the observed number of rings in one of the spin components. This is not a precise measurement of $b$, and we will consider all the values of $b$. The conditions $a>b$ and $a>a_d$ are always assumed.
+
+The equation for the stationary states is obtained by taking the derivative of the energy,
+\[
+ -\frac12\Delta\psi+U\psi+4\pi(a-b)\rho\psi+\frac{4\pi}s\,B\cdot S\psi=\mu\psi ,\qquad B=(b-a_d)M+3a_d\,\Pi M .
+\]
+In a magnetic field along the axis $e$ we have one more term $-p\,e\cdot S\psi$, where $p$ is the Zeeman energy per unit of spin.
+
+For the trap we take $U=\frac12\sum_i\omega_i^2x_i^2$, unless otherwise specified. We call a trap round if $\omega_1=\omega_2$. Its axis is then the $z$ axis, and we write $r$ for the distance to the axis, and $\varphi$ for the angle. In~\cite{Ma} the frequencies were $110,110,130$ Hz. The length $l=\sqrt{\hbar/m\omega_1}$ of this trap is $0.78$ micrometers, so $a_d/l=0.00407$. With $l=1$ the gas depends only on $\mathcal Na,\mathcal Nb,\mathcal Na_d$ and on the ratio of the frequencies. We use the variable
+\[
+ X=\frac{\mathcal Na_d}l ,
+\]
+which is $203$ for the 50000 atoms of the experiment.
+
+\section{Spins are never parallel}
+
+In a homogeneous solid ellipsoid with uniform magnetization, the magnetic field inside is uniform too. So the spins feel no force which would turn them, and the uniform state is stationary for all sizes. This is the basis of the theorem of Brown and of its generalizations. The density of a condensate is never homogeneous, and this makes a big difference. The next statement is about all the stationary states, and not only about the minimum of the energy as in~\cite{Br}.
+
+\begin{thm}\label{parallel}
+Let $\psi=h(x)\zeta$ be a stationary state on $\mathbb R^3$, with finite energy, where $h\neq0$ is a function and $\zeta$ is a fixed unit vector, for a smooth trap, for $a_d>0$, for any contact forces which are invariant under rotations, and in a constant magnetic field. Then $\langle S\zeta,\zeta\rangle=0$.
+\end{thm}
+
+\begin{proof}
+We put $\rho=|h|^2$ and $v=\frac1s\langle S\zeta,\zeta\rangle$, so that $M=\rho v$. The contact forces give a term $\rho h\,G(\zeta)$ in the equation, with a vector $G(\zeta)$. If $B'=\frac{4\pi a_d}s(3\Pi-1)(\rho v)$ and $p$ is the vector of the Zeeman energies, then
+\[
+ -\frac12\Delta h\,\zeta+(U-\mu)h\zeta+\rho h\,G(\zeta)+h\sum_a(B'_a-p_a)S_a\zeta=0 .
+\]
+The scalar product with $\zeta$ gives an equation $-\frac12\Delta h+Wh=0$, where $W$ is real. Since $h$ is in $L^6$, and $\Pi$ is bounded on $L^3$, the function $W$ is locally in $L^3$. So by unique continuation~\cite{FG} the set of zeros of $h$ has measure $0$. Let $\lambda$ be a real linear form on $\mathbb C^{2s+1}$ which vanishes on $\mathbb C\zeta$, and let $c_a=\lambda(S_a\zeta)$. We divide by $h$ and we apply $\lambda$. Almost everywhere we have
+\[
+ \sum_ac_aB'_a+\lambda(G(\zeta))\,\rho=\sum_ac_ap_a .
+\]
+The left side is in $L^2$, so the constant at right is $0$. We take the Fourier transform. The function $\widehat\rho$ is continuous, with $\widehat\rho(0)=\mathcal N$, so for all the directions $\nu$ we obtain
+\[
+ \frac{4\pi a_d}s\big(3(c\cdot\nu)(v\cdot\nu)-c\cdot v\big)+\lambda(G(\zeta))=0 .
+\]
+Suppose that $v\neq0$. The product $(c\cdot\nu)(v\cdot\nu)$ does not depend on $\nu$, and it is $0$ for $\nu$ orthogonal to $v$. So $c\cdot\nu=0$ whenever $v\cdot\nu\neq0$, and hence $c=0$. This holds for all $\lambda$, and therefore all the vectors $S_a\zeta$ are multiples of $\zeta$. Then the commutators of the matrices $S_a$ vanish on $\zeta$, so $S_a\zeta=0$ and $v=0$, a contradiction.
+\end{proof}
+
+This proves Theorem~\ref{A}. The physical reason is simple. If the spins point along $z$, then the magnetic field has a component orthogonal to $z$, which is proportional to $\partial_x\partial_z\Delta^{-1}\rho$ in the direction $x$. Near the center it behaves as $xz$. It turns the spins outwards above the center and inwards below, and this is the flower. For the contact forces alone, without field, the situation is the opposite one. The ground states are of the form $h(x)\zeta$, see~\cite{LC} for spin 1, and~\cite{OT} for chromium.
+
+How much do the spins turn? In a small cloud the angle is proportional to $\mathcal Na_d/sl$, by perturbation theory. For europium with $b=0$, just before the flower disappears at $X=3.70$, the average of $S_z$ is still $5.99$. If the angular momentum of the cloud is fixed, as we will explain in Section 9, then the flower continues to exist at larger sizes. The next picture shows the spins for 5000 atoms in the trap of the experiment, in a plane which contains the axis. At the end of the petals the angle with the axis is 24 degrees.
+
+\begin{center}
+\begin{tikzpicture}[scale=.95,>=stealth,font=\small]
+\shade[inner color=black!28,outer color=white] (0,0) ellipse (3.3 and 2.9);
+\foreach \x/\z/\u/\w in {.11/-1.96/-.02/1,.85/-1.96/-.15/.989,1.74/-1.96/-.299/.954,2.65/-1.96/-.41/.912,.11/-1.01/-.013/1,.85/-1.01/-.099/.995,1.74/-1.01/-.213/.976,2.65/-1.01/-.32/.943,.11/-.08/-.001/1,.85/-.08/-.008/1,1.74/-.08/-.019/.996,2.65/-.08/-.031/.983,.11/1.01/.013/1,.85/1.01/.099/.995,1.74/1.01/.213/.976,2.65/1.01/.32/.943,.11/1.96/.02/1,.85/1.96/.15/.989,1.74/1.96/.299/.954,2.65/1.96/.41/.912}{
+ \draw[->,magenta,thick] ({\x-.33*\u},{\z-.33*\w})--({\x+.33*\u},{\z+.33*\w});
+ \ifdim\x pt>.5pt \draw[->,magenta,thick] ({-\x+.33*\u},{\z-.33*\w})--({-\x-.33*\u},{\z+.33*\w});\fi}
+\draw[->] (4.2,-2)--(4.2,-1) node[above] {$z$}; \draw[->] (4.2,-2)--(5.2,-2) node[right] {$x$};
+\end{tikzpicture}
+\end{center}
+
+\section{Contact forces against dipoles}
+
+The stray field costs energy, and the rest of the magnetic energy is $-2\pi a_d\int|M|^2$. So the dipoles contain an attractive contact force between parallel spins, of length $a_d$, and we have to compare it with $b$. For a number $c>0$ and for a function $f\geq0$ let
+\[
+ E_c(f)=\int\frac12|\nabla f|^2+Uf^2+2\pi c\,f^4
+\]
+be the energy of a gas without spin, with scattering length $c$. The minimum with $\mathcal N$ atoms is attained for a single function $f_c$, which is positive.
+
+\begin{lem}\label{bounds}
+For $b\geq a_d$ we have $E(\psi)\geq E_{a-b}(|\psi|)$. For $b\leq a_d$ we have
+\[
+ E(\psi)\geq E_{a-a_d}(|\psi|)+2\pi(a_d-b)\int\big(\rho^2-|M|^2\big)+6\pi a_d\int|\Pi M|^2 ,
+\]
+where the last $2$ terms are positive or zero.
+\end{lem}
+
+\begin{proof}
+We have $|\nabla\psi|\geq|\nabla|\psi||$. The interaction energy is the integral of
+\[
+ 2\pi(a-b)\rho^2-2\pi(a_d-b)|M|^2+6\pi a_d|\Pi M|^2 .
+\]
+For $b\geq a_d$ the last 2 terms are positive or zero. For $b\leq a_d$ we write $-|M|^2=-\rho^2+(\rho^2-|M|^2)$ and we use $(a-b)-(a_d-b)=a-a_d$.
+\end{proof}
+
+The lemma has a simple meaning. The smallest possible scattering length of the cloud is $a-\max(a_d,b)$, and this is $a-b$ if the contact forces win, and $a-a_d$ if the dipoles win. In the first case the minimum can be attained. In the second case the energy is between the ones of 2 gases without spin, of lengths $a-a_d$ and $a-b$, because the unmagnetized clouds have the second one. In the next picture the length for europium must be in the blue region. The points are 2 clouds with 50000 atoms, which will be computed later.
+
+\begin{center}
+\begin{tikzpicture}[x=.095cm,y=.042cm,>=stealth,font=\small]
+\fill[blue!12] (0,110)--(60,50)--(0,50)--cycle;
+\draw[->] (0,0)--(112,0) node[right] {$b$};
+\draw[->] (0,0)--(0,122) node[above] {effective length};
+\foreach \x in {20,40,60,80,100} \draw (\x,2)--(\x,-2) node[below] {$\x$};
+\foreach \y in {50,110} \draw (.9,\y)--(-.9,\y) node[left] {$\y$};
+\draw[blue,thick] (0,50)--(60,50); \draw[blue,thick,dashed] (0,110)--(60,50);
+\draw[magenta,very thick] (60,50)--(108,2);
+\draw[black!45,dashed] (60,0)--(60,118) node[right] {$b=a_d$};
+\fill (0,56.45) circle (1.7pt) (55,52.78) circle (1.7pt);
+\node[blue] at (17,70) {dipoles win}; \node[magenta] at (93,42) {contact forces win}; \node[blue] at (44,87) {$a-b$}; \node[blue] at (25,40) {$a-a_d$};
+\end{tikzpicture}
+\end{center}
+
+When the contact forces win we know everything.
+
+\begin{thm}\label{nomagnet}
+If $b\geq a_d$, then in every trap and for every number of atoms the ground states are the functions $f_{a-b}\,\zeta$, where $\zeta$ is a fixed unit vector with $\langle S\zeta,\zeta\rangle=0$.
+\end{thm}
+
+\begin{proof}
+These functions have $M=0$ and their energy is the minimum of $E_{a-b}$, so they are ground states by Lemma~\ref{bounds}. Conversely, for a ground state $\psi$ we have $|\psi|=f_{a-b}$ and $\psi=|\psi|\zeta(x)$ with $\nabla\zeta=0$, because $|\nabla\psi|^2=|\nabla|\psi||^2+\rho|\nabla\zeta|^2$. So $\zeta$ is constant and $M=\rho v$ with $v=\frac1s\langle S\zeta,\zeta\rangle$. For $b>a_d$ we must have $M=0$. For $b=a_d$ we must have $\Pi(\rho v)=0$. After a Fourier transform this gives $v\cdot\nu=0$ for all $\nu$, so $v=0$.
+\end{proof}
+
+We will call these states \emph{unmagnetized clouds}, also when $b<a_d$. They are stationary for all the values of the constants, and they have the same energy, denoted by $E_0$. Every other state with $M=0$ has a larger energy, by the same proof. There are many of them, because the condition $\langle S\zeta,\zeta\rangle=0$ has many solutions $\zeta$. With all the 7 scattering lengths the energy would depend on $\zeta$, and one of them would be preferred. In chromium it is a regular hexagon~\cite{OT}, and there the forces between the spins are more than 3 times stronger than the dipoles. For europium with $b=55$ the dipoles win by 5 Bohr radii.
+
+If $b<a_d$ then the lower bound of Lemma~\ref{bounds} is not attained. This would need fully polarized spins without divergence and without any change of direction, and we have seen that this is impossible. So the kinetic energy decides, and it depends on the size of the cloud.
+
+\section{Small clouds and demagnetizing factors}
+
+In a small cloud all the atoms are in the lowest state $\varphi_0$ of the trap, and only the vector $\zeta$ has to be found. If $\rho=|\varphi_0|^2$ and the spins are polarized in the direction $e$, we need the energy of the stray field of $\rho e$. For a density which depends only on $\sum_ix_i^2/\sigma_i^2$ this is a classical quantity.
+
+\begin{lem}\label{demag}
+Let $\rho(x)=h(\sum_ix_i^2/\sigma_i^2)$, and let $e_1,e_2,e_3$ be the directions of the axes. Then for all $v\in\mathbb R^3$
+\[
+ \int|\Pi(\rho v)|^2=\sum_i\tau_iv_i^2\int\rho^2 ,\qquad
+ \tau_i=\frac{\sigma_1\sigma_2\sigma_3}{4\pi}\int_{S^2}\frac{\nu_i^2\,d\nu}{(\sum_j\sigma_j^2\nu_j^2)^{3/2}} ,
+\]
+and the numbers $\tau_i$ do not depend on $h$. They are the demagnetizing factors of the ellipsoid with semiaxes $\sigma_i$, with $\tau_1+\tau_2+\tau_3=1$.
+\end{lem}
+
+\begin{proof}
+The Fourier transform of $\rho$ is a function of $\sum_i\sigma_i^2k_i^2$. In the integral of $(\nu\cdot v)^2|\widehat\rho|^2$ the mixed terms vanish by symmetry. We integrate first over $|k|$, and we get the factor $(\sum_j\sigma_j^2\nu_j^2)^{-3/2}$. The case of the characteristic function of the ellipsoid is the classical one.
+\end{proof}
+
+So for the first order in $\mathcal N$ the liquid magnet is similar to the solid one. For the sphere $\tau_i=\frac13$. The smallest factor corresponds to the longest axis.
+
+\begin{thm}\label{small}
+Consider a harmonic trap, and let $\tau$ be the smallest demagnetizing factor of the ellipsoid with semiaxes $\omega_i^{-1/2}$. We fix $a,b,a_d$ and we let $\mathcal N\to0$.
+
+$(1)$ If $b<a_d(1-3\tau)$, then the ground states become completely magnetized, along the longest axis of the cloud, or orthogonally to the shortest one if the $2$ others are equal.
+
+$(2)$ If $b>a_d(1-3\tau)$, then for $\mathcal N$ small enough the ground states are exactly the unmagnetized clouds.
+\end{thm}
+
+\begin{proof}
+(1) Let $\varphi_0$ be the lowest state of $H=-\frac12\Delta+U$, with energy $\varepsilon_0$, and let $I=\int\varphi_0^4$. For $\mathcal N$ small the ground states are close to the states $\sqrt{\mathcal N}\varphi_0\zeta$, because the first excited state of $H$ has a larger energy. For each $\zeta$ there is a unique best correction which is small and orthogonal to $\varphi_0$ in all the components, by the implicit function theorem, and it is analytic in $\mathcal N$, uniformly in $\zeta$. So the energy per atom is
+\[
+ \varepsilon_0+2\pi\mathcal NI\Big(a-b+\sum_i(b-a_d+3a_d\tau_i)v_i^2\Big)+O(\mathcal N^2) ,
+\]
+where $v=\frac1s\langle S\zeta,\zeta\rangle$. The smallest coefficient is $b-a_d+3a_d\tau<0$, so the minimum is for $|v|=1$ in this direction.
+
+(2) We can assume $b<a_d$, by Theorem~\ref{nomagnet}. Let $f=f_{a-b}$ and $L=-\frac12\Delta+U+4\pi(a-b)f^2-\mu$, so that $Lf=0$. For every $\psi$ with $\mathcal N$ atoms we have the identity
+\[
+ E(\psi)-E_0=\langle L\psi,\psi\rangle+2\pi(a-b)\int(\rho-f^2)^2+2\pi\int3a_d|\Pi M|^2-(a_d-b)|M|^2 .
+\]
+We write $\psi=f\xi+\chi$, where $\xi\in\mathbb C^{2s+1}$ and all the components of $\chi$ are orthogonal to $f$. Then $|\xi|\leq1$, and $M=f^2w+n$ with $w=\frac1s\langle S\xi,\xi\rangle$ and $|n|\leq2f|\chi|+|\chi|^2$. By symmetry $\int|\Pi(f^2w)|^2\geq\tau'|w|^2\int f^4$, with $\tau'\to\tau$ when $\mathcal N\to0$. For $\epsilon>0$ we have
+\begin{align*}
+ \int|M|^2&\leq(1+\epsilon)\,|w|^2\int f^4+(1+\epsilon^{-1})\int|n|^2 ,\\
+ \int|\Pi M|^2&\geq(1-\epsilon)\,\tau'|w|^2\int f^4-(\epsilon^{-1}-1)\int|n|^2 .
+\end{align*}
+Since $3a_d\tau>a_d-b$, for $\epsilon$ small the last integral in the identity is at least $c|w|^2\int f^4-C\int|n|^2$, with $c>0$. Now $\int|n|^2\leq8\int f^2|\chi|^2+2\int|\chi|^4$. We have $f^2\leq C\mathcal N$. If $E(\psi)\leq E_0$ then $\int|\nabla\psi|^2\leq2E_0\leq C\mathcal N$, and the inequalities of Sobolev give $\int|\chi|^4\leq C\mathcal N\|\chi\|^2$, where $\|\cdot\|$ is the norm of $H^1$. On the other hand $\langle L\psi,\psi\rangle=\langle L\chi,\chi\rangle\geq c'\|\chi\|^2$, with $c'$ independent of $\mathcal N$. So
+\[
+ E(\psi)-E_0\geq(c'-C\mathcal N)\,\|\chi\|^2+2\pi c\,|w|^2\int f^4 .
+\]
+For $\mathcal N$ small this is positive, except for $\chi=0$ and $w=0$. Then $\psi=f\xi$ is an unmagnetized cloud.
+\end{proof}
+
+For a spherical trap the limit is at $b=0$. For the trap of the experiment $1-3\tau=0.034$, so the limit is at 2 Bohr radii, and for a very long or a very flat trap it tends to $a_d$. In a long trap the spins are parallel to the axis, and in a flat one they are in the plane, as for small solid particles.
+
+In the spherical trap with $b$ close to $0$ all the vectors $\zeta$ have the same energy at the first order, and the second order decides. It contains the flower, that is, the energy that the atoms gain by turning their spins a little. Let us compute it.
+
+\begin{thm}\label{slope}
+In a spherical trap with $l=1$ let $b=t\,\mathcal Na_d^2$ with $t$ fixed, and let
+\[
+ t_s=\frac{2\sqrt2}{15\sqrt\pi}\,\big(8\sqrt3-4\pi-1\big)\,\frac{4s+3}s .
+\]
+When $\mathcal N\to0$ the ground states become completely magnetized if $t<t_s$, and $\frac1{\mathcal N}\int|M|\to0$ if $t>t_s$.
+\end{thm}
+
+\begin{proof}
+We have $\varphi_0=\pi^{-3/4}e^{-|x|^2/2}$ and $I=(2\pi)^{-3/2}$. For $\psi=\sqrt{\mathcal N}(\varphi_0\zeta+\chi)$, with $\chi$ orthogonal to $\varphi_0$, as in the proof of Theorem~\ref{small}, the energy per atom is minimal for $\chi=-\mathcal NRg+O(\mathcal N^2)$, where $R$ is the inverse of $H-\frac32$ on the orthogonal of $\varphi_0$, and where $g$ is the force on the atoms in the state $\varphi_0\zeta$. The gain is $\mathcal N^2\langle Rg,g\rangle$. The contact force $4\pi(a-b)\varphi_0^3\zeta$ is radial. In the magnetic force only the part $T=\Pi-\frac13$ remains, because the term with $b$ is of higher order, and this part is
+\[
+ g_d=\frac{12\pi a_d}s\,\varphi_0\sum_{ij}T_{ij}(\varphi_0^2)\,v_j\,S_i\zeta .
+\]
+The functions $T_{ij}(\varphi_0^2)$ are spherical harmonics of degree 2 multiplied by radial functions. So there is no mixed term with the contact force, whose contribution does not depend on $\zeta$. By invariance under rotations
+\[
+ \langle R\varphi_0T_{ij}(\varphi_0^2),\varphi_0T_{kl}(\varphi_0^2)\rangle=Q\Big(\frac{\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}}2-\frac{\delta_{ij}\delta_{kl}}3\Big) .
+\]
+We use $\sum_i|S_i\zeta|^2=s(s+1)$, and we find that the energy per atom is
+\[
+ c(\mathcal N)+\mathcal N^2a_d^2\left(2\pi It\,|v|^2-144\pi^2Q\Big(\frac{s+1}{2s}\,|v|^2+\frac{|(v\cdot S)\zeta|^2}{6s^2}\Big)\right)+O(\mathcal N^3) ,
+\]
+where $c(\mathcal N)$ does not depend on $\zeta$. Now $|(v\cdot S)\zeta|\leq s|v|$, with equality for the combinations of the 2 states with spin $\pm s$ along $v$. So the bracket is at least $2\pi I(t-t_s)|v|^2$, with
+\[
+ t_s=\frac{72\pi Q}I\Big(\frac{s+1}{2s}+\frac16\Big)=\frac{12\pi Q}I\cdot\frac{4s+3}s .
+\]
+For $t<t_s$ the minimum is only at the states with $|v|=1$, and for $t>t_s$ only at $v=0$.
+
+It remains to compute $Q$. We have $R=\int_0^\infty(e^{-y(H-3/2)}-P)\,dy$, where $P$ is the projection on $\varphi_0$. Multiplied by $\varphi_0$ at both sides, the kernel of $e^{-y(H-3/2)}$ is the law of 2 Gaussian vectors with correlation $e^{-y}$. After a Fourier transform, with $u=e^{-y}$ we get
+\[
+ 5Q=\frac2{3(2\pi)^6}\int_0^1\frac{du}u\int\!\!\int P_2(\cos\gamma)\,e^{-\frac12(|k|^2+|k'|^2)+\frac u2k\cdot k'}\,dk\,dk' ,
+\]
+where $\gamma$ is the angle between $k$ and $k'$, and $P_2$ is the polynomial of Legendre. Expanding in powers of $u$ we obtain $Q=\Sigma/60\pi^3$, where
+\[
+ \Sigma=\sum_{j\geq0}\frac{(2j+3)(2j+1)\cdots1}{2^j\,j!\,4^{j+1}\,(2j+5)(2j+2)}=\frac14\int_0^1\frac{u-u^4}{(1-u^2/4)^{5/2}}\,du=\frac{8\sqrt3-4\pi-1}3 .
+\]
+The integral is computed with $u=2\sin y$, and this gives the formula in the statement.
+\end{proof}
+
+This proves Theorem~\ref{B}. The program \texttt{constants.py} checks the sum of the series, and the numerical ground states of Section 8 give the same slope with 3 digits, by extrapolation to $\mathcal N=0$. The number $t_s$ decreases with the spin, and it has a finite limit.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+\hline
+spin $s$&$1$&$2$&$3$&$4$&$6$&$8$&$\infty$\\
+\hline
+slope $t_s$&$0.2160$&$0.1697$&$0.1543$&$0.1466$&$0.1388$&$0.1350$&$0.1234$\\
+\hline
+\end{tabular}
+\end{center}
+
+On the line $t=t_s$ all the vectors $\cos\theta\,|s\rangle+\sin\theta\,|-s\rangle$ have the same energy at this order, and they connect the magnetized clouds to the unmagnetized one. So we have to go one step further.
+
+\begin{thm}\label{mixed}
+Let $s\geq2$. In a spherical trap with $l=1$ let $b=t_s\,\mathcal Na_d^2+\tau\,\mathcal N^2a_d^3$ with $\tau$ fixed. There are $2$ numbers $\tau_-<\tau_+$, which depend only on $s$ and $a/a_d$, such that when $\mathcal N\to0$ the average polarization $\frac1{\mathcal N}|\int M|$ of the ground states tends to a limit $q$, with
+\[
+ q=1\ \hbox{ for }\tau\leq\tau_- ,\qquad q=\Big(\frac{\tau_+-\tau}{\tau_+-\tau_-}\Big)^{1/2}\ \hbox{ for }\tau_-\leq\tau\leq\tau_+ ,\qquad q=0\ \hbox{ for }\tau\geq\tau_+ .
+\]
+For $\tau<\tau_+$ the ground states are close to $\sqrt{\mathcal N}\varphi_0\,(\cos\theta\,|s\rangle+\sin\theta\,|-s\rangle)$, up to phases and rotations, with $\cos2\theta=q$.
+\end{thm}
+
+\begin{proof}
+We put $X=\mathcal Na_d$, $A=a/a_d$, $T_i=S_i/s$ and $\Theta=3\Pi-1$. For a state $\psi$ of norm $1$ the energy per atom is $\langle H\psi,\psi\rangle+XF+X(t_sX+\tau X^2)G$, with
+\[
+ F=2\pi\int A\rho^2+M\cdot\Theta M ,\qquad G=2\pi\int|M|^2-\rho^2 .
+\]
+Its minimum for a given $\zeta$ is a power series in $X$, uniformly in $\zeta$. By the previous proof, the coefficient of $X^2$ is minimal exactly for $v=0$, and for the vectors $\cos\theta\,|s\rangle+\sin\theta\,|-s\rangle$ with respect to an axis along $v$. So the limits of the ground states are in this set, and there they minimize the coefficient of $X^3$. Let $\eta=\varphi_0\zeta$, and let $\eta+Xw$ be the state at the first order. The coefficient of $X^3$ is
+\[
+ C(\zeta)=F_2-2F(\eta)\int|w|^2+t_s\,G_1+\tau\,G(\eta) ,
+\]
+where $F_2$ and $G_1$ are the coefficients of $X^2$ and of $X$ in $F(\eta+Xw)$ and $G(\eta+Xw)$. The second correction of the state does not appear, because $w$ is optimal, and the term with $F(\eta)$ comes from the norm. For $v=0$ the function $w$ is a radial function multiplied by $\zeta$, and $C(\zeta)=C_0$ does not depend on $\zeta$.
+
+Now let $v=qe_z$. We put $\rho_0=\varphi_0^2$, $\nu=x/|x|$ and $p=3\nu_z\nu-e_z$. By solving the equation of Poisson for a radial density we get
+\[
+ \Theta(\rho_0e_z)=D_0\,p ,\qquad D_0(r)=\rho_0(r)-3\int_0^1t^2\rho_0(tr)\,dt=-2r^2\int_0^1t^4\rho_0(tr)\,dt .
+\]
+So $w=w_0\zeta+q\,d\,p\cdot T\zeta$, with radial functions $w_0$ and $d$, where $d\,p_z=-4\pi R(\varphi_0D_0p_z)$. The numbers $Re\langle T_iT_j\zeta,\zeta\rangle$ form the diagonal matrix with entries $\frac1{2s},\frac1{2s},1$, because 3 or fewer spin operators do not connect $|s\rangle$ and $|-s\rangle$. Therefore the first variation of $M$ is linear in $q$, and the one of $\rho$ is $2\varphi_0(w_0+q^2d\,p_z)$. We look at all the terms of $C(\zeta)$. They are polynomials of degree 2 in $q^2$, and $q^4$ appears only in the square of the variation of $\rho$, and in the product of $\Theta(\rho_0v)$ with the magnetization of $w$. By using
+\[
+ \langle(p\cdot T)^3\zeta,\zeta\rangle=q\,\big(p_z^3+Kp_z(p_x^2+p_y^2)\big) ,\qquad K=\frac{3s-1}{2s^2} ,
+\]
+and the averages $\frac45,\frac{16}{35},\frac{12}{35}$ of $p_z^2$, $p_z^3$, $p_z(p_x^2+p_y^2)$ on the sphere, we obtain $C(\zeta)=C_0+(C_2+\sigma\tau)q^2+C_4q^4$ with $\sigma=2\pi\int\rho_0^2=(2\pi)^{-1/2}$ and
+\[
+ C_4=4\pi\int d^2\Big(\frac{8A}5\,\rho_0+\frac{16+12K}{35}\,D_0\Big) .
+\]
+
+We show that $C_4>0$. Let $d=r^2\varphi_0\,Y$. The equation for $d$ becomes
+\[
+ \Big(-\frac12\Delta_7+x\cdot\nabla+2\Big)Y=-\frac{4\pi D_0}{r^2}=8\pi\int_0^1t^4\rho_0(tr)\,dt ,
+\]
+where $\Delta_7$ is the Laplacian for the radial functions in dimension 7. The right side is positive and decreasing. The inverse of the operator is an integral of dilations and of convolutions with Gaussians, so $Y$ is positive and decreasing too. On the other hand $-D_0/\rho_0$ is increasing. So its mean value with the weight $\rho_0d^2=r^4\rho_0^2Y^2$ is at most the one with the weight $r^4\rho_0^2$, by the inequality of Chebyshev, and
+\[
+ \frac{\int(-D_0)\,d^2}{\int\rho_0\,d^2}\leq3\int_0^1t^2\Big(\frac2{1+t^2}\Big)^{7/2}dt-1=\frac95 .
+\]
+Since $A>1$ and $K\leq\frac58$, we have $\frac{8A}5>\frac95\cdot\frac{16+12K}{35}$, and so $C_4>0$. The minimum of $(C_2+\sigma\tau)q^2+C_4q^4$ over $0\leq q\leq1$ is the one in the statement, with $\tau_+=-C_2/\sigma$ and $\tau_-=-(C_2+2C_4)/\sigma$.
+\end{proof}
+
+For europium the program \texttt{cubic.py} gives $\tau_-=-0.2467$ and $\tau_+=-0.1238$. It computes $C(\zeta)$ from the definition, for several values of $q$, and it finds the same $C_4$ as the formula. So near the origin of the first picture the flower ends at $b/a_d=t_6X-0.247X^2$, the magnetization ends at $t_6X-0.124X^2$, and between these 2 lines the square of the polarization is a linear function of $b$. Here is the limit $q$ of the polarization, as a function of $\tau$.
+
+\begin{center}
+\begin{tikzpicture}[x=26cm,y=2.7cm,>=stealth,font=\small]
+\draw[->] (-.35,0)--(.03,0) node[right] {$\tau$};
+\draw[->] (0,0)--(0,1.25) node[above] {$q$};
+\foreach \x/\t in {-.3/-.3,-.2467/\tau_-,-.1238/\tau_+} \draw (\x,.03)--(\x,-.03) node[below] {$\t$};
+\draw (.002,1)--(-.002,1) node[right] {$\;1$};
+\draw[blue,very thick] (-.34,1)--(-.2467,1);
+\draw[brown,very thick] plot[smooth] coordinates {(-.2467,1) (-.2233,.9) (-.2025,.8) (-.184,.7) (-.168,.6) (-.1545,.5) (-.1435,.4) (-.1349,.3) (-.1287,.2) (-.125,.1) (-.1238,0)};
+\draw[brown,very thick] (-.1238,0)--(0,0);
+\draw[black!45,dashed] (-.2467,0)--(-.2467,1.1);
+\node[blue] at (-.3,.6) {flower}; \node[brown] at (-.215,.4) {mixture}; \node at (-.06,.3) {no magnetism};
+\end{tikzpicture}
+\end{center}
+
+\section{The birth of a vortex}
+
+We consider now a round trap and an unmagnetized cloud $f\zeta$, with $0<b<a_d$ and $f=f_{a-b}$, and we let it grow. By Theorem~\ref{nomagnet} and by Lemma~\ref{bounds} the cloud could gain energy with a magnetization without divergence. The simplest field of this type is $h(r,z)\widehat\varphi$, where $\widehat\varphi$ is the unit vector tangent to the circles around the axis. How can the atoms produce it?
+
+\begin{lem}\label{local}
+Consider the states $\psi=\sum_m(-i)^mu_m(r,z)\,e^{-im\varphi}|m\rangle$, where the functions $u_m=u_{-m}$ are real. Their magnetization is of the form $h(r,z)\widehat\varphi$, so $\Pi M=0$, and their energy is
+\[
+ E(\psi)=\int\frac12|\nabla\psi|^2+U\rho+2\pi(a-b)\rho^2-2\pi(a_d-b)|M|^2 ,
+\]
+which contains only contact forces.
+\end{lem}
+
+\begin{proof}
+We have $sM_z=\sum_mmu_m^2=0$. The number $s(M_x+iM_y)$ is a sum of terms $\psi_m\overline{\psi_{m+1}}$ with positive coefficients. Here the product of the factors $(-i)^m$ and $i^{m+1}$ is $i$, so $M_x+iM_y=ie^{i\varphi}h$ with $h$ real. This is the vector $h\widehat\varphi$.
+\end{proof}
+
+So these vortices do not feel that the magnetic forces have a long range. For them the gas is an ordinary one, where $b$ is replaced by $b-a_d$. The total angular momentum of such a state about the axis is $0$, because the component $m$ has the winding number $-m$. We write $g=4\pi(a-b)$ and
+\[
+ L=-\frac12\Delta+U+gf^2-\mu ,\qquad\kappa=4\pi\,\frac{s+1}s\,(a_d-b) .
+\]
+Let $\kappa_1$ be the minimum of $\langle Lu,u\rangle/\int f^2|u|^2$ over the functions of the form $u(r,z)e^{i\varphi}$. It depends only on the unmagnetized cloud.
+
+\begin{thm}\label{critical}
+Let $0<b<a_d$. In a round trap, if $\kappa>\kappa_1$ then no unmagnetized cloud is a ground state. If in addition the trap is harmonic, then
+\[
+ \min\phi\leq\kappa_1\leq\frac{\int\phi\,r^2f^4}{\int r^2f^4}=\frac{\mathcal N}{\int r^2f^4} ,\qquad\phi=-\frac{\partial_rf}{r\,f^3} ,
+\]
+so $\kappa_1$ is between the minimum and the mean value of the function $\phi$.
+\end{thm}
+
+\begin{proof}
+We consider the state $f|0\rangle$, and the perturbation
+\[
+ \delta=\frac u{i\sqrt2}\,\big(e^{-i\varphi}|1\rangle-e^{i\varphi}|-1\rangle\big) ,
+\]
+with $u(r,z)$ real. Then $\int|\delta|^2=\int u^2$, and $\delta$ is orthogonal to $f|0\rangle$ at each point. At the first order the magnetization is $M=\sqrt{2(s+1)/s}\,fu\,\widehat\varphi$, since the matrix elements of $S$ between $|0\rangle$ and $|\pm1\rangle$ contain $\sqrt{s(s+1)}$. By Lemma~\ref{local} the energy at the second order is
+\[
+ \langle Lue^{i\varphi},ue^{i\varphi}\rangle-2\pi(a_d-b)\cdot\frac{2(s+1)}s\int f^2u^2=\langle Lue^{i\varphi},ue^{i\varphi}\rangle-\kappa\int f^2u^2 .
+\]
+For $\kappa>\kappa_1$ this is negative for some $u$. So the energy can be smaller than $E_0$, which is the energy of all the unmagnetized clouds.
+
+For the bounds, we differentiate the equation $Lf=0$. For a harmonic trap we have $L(xf)=-\partial_xf$, since $f$ satisfies the equation and $\Delta(xf)=x\Delta f+2\partial_xf$. The same holds for $y$, and therefore
+\[
+ L(rf\,e^{i\varphi})=-\partial_rf\,e^{i\varphi}=\phi f^2\cdot rf\,e^{i\varphi} .
+\]
+With $u=rf$ we get the upper bound, and $\int\phi r^2f^4=-\int rf\partial_rf=\mathcal N$ by integration by parts. For the lower bound we write $u=rfw$, with $w$ real. An integration by parts gives
+\[
+ \langle Lue^{i\varphi},ue^{i\varphi}\rangle=\int\frac12r^2f^2|\nabla w|^2+\int\phi f^2u^2\geq\min\phi\int f^2u^2 .
+\]
+Here $\phi>0$, because $f$ is a decreasing function of $r$.
+\end{proof}
+
+The equality in the upper bound holds only if $\phi$ is constant. In a spherical trap the lower bound is explicit too, because the minimum of $\phi$ is at the center.
+
+\begin{lem}\label{center}
+In a spherical harmonic trap with $\omega=1$ the function $\phi$ is increasing in the distance to the center, and its minimum is $\frac23\big(\mu f(0)^{-2}-g\big)$.
+\end{lem}
+
+\begin{proof}
+We write $f(x)=F(y)$ with $y=\frac12|x|^2$, and $p=-F'/F>0$, so that $\phi=p/F^2$. The equation $Lf=0$ becomes the first equation below, and its derivative is the second one,
+\begin{align*}
+ y\,p'&=y(p^2-1)-\frac32\,p+\mu-gF^2 ,\\
+ y\,p''+\Big(\frac52-2yp\Big)p'&=p^2-1+2g\,pF^2 .
+\end{align*}
+At $y=0$ the first equation gives the value of $\phi$. Since $F$ is decreasing, it is enough to show that $p$ does not decrease. We know that $p\to1$ at infinity. If $p$ decreases somewhere, then it has a local maximum at some $y_0\geq0$, with smaller values just after it. The second equation shows that $p^2-1+2g\,pF^2\leq0$ at $y_0$. So $p(y_0)<1$, and $p$ must increase again later. Then it has a local minimum at some $y_1>y_0$, with $p(y_1)<p(y_0)$, and there $p^2-1+2g\,pF^2\geq0$. But $p$ and $F$ are both smaller at $y_1$, a contradiction.
+\end{proof}
+
+The next picture shows the number $4\kappa_1\mu^2/g$ in a spherical trap, as a function of $\mu$, with $\omega=1$, together with the 2 bounds multiplied by the same factor, computed by \texttt{ball.py}. We will see that the 3 curves have finite limits when $\mu\to\infty$.
+
+\begin{center}
+\begin{tikzpicture}[x=.6cm,y=.165cm,>=stealth,font=\small]
+\draw[->] (0,0)--(22,0) node[right] {$\mu$};
+\draw[->] (0,0)--(0,30) node[above] {$4\kappa_1\mu^2/g$};
+\foreach \x in {5,10,15,20} \draw (\x,.3)--(\x,-.3) node[below] {$\x$};
+\foreach \y in {5,20,25} \draw (.12,\y)--(-.12,\y) node[left] {$\y$};
+\draw[black!45,dashed] (0,12.883)--(21.5,12.883);
+\draw[blue,thick] plot[smooth] coordinates {(2.8,28.67) (3,26.8) (3.5,23.77) (4,21.96) (5,19.91) (6,18.79) (7,18.1) (8,17.64) (10,17.06) (12,16.73) (15,16.43) (18,16.26) (21,16.15)};
+\draw[magenta,very thick] plot[smooth] coordinates {(2.8,21.92) (3,20.56) (3.5,18.35) (4,17.05) (5,15.59) (6,14.82) (7,14.35) (8,14.04) (10,13.66) (12,13.45) (15,13.27) (18,13.16) (21,13.1)};
+\draw[brown,thick] plot[smooth] coordinates {(2.8,3.711) (3,3.361) (3.5,2.82) (4,2.533) (5,2.272) (6,2.167) (7,2.115) (8,2.085) (10,2.053) (12,2.036) (15,2.023) (18,2.016) (21,2.011)};
+\node[blue] at (9.5,20) {mean value}; \node[magenta] at (17.5,10.7) {exact}; \node[brown] at (17.5,4.4) {minimum}; \node[left] at (0,12.883) {$\Lambda$};
+\end{tikzpicture}
+\end{center}
+
+What happens below $\kappa_1$? The state $f|0\rangle$ and the vortex have the total angular momentum $0$ about the axis. This means $J\psi=0$, where $J=S_z-i\partial_\varphi$, so that $\psi_m=y_m(r,z)\,e^{-im\varphi}$ with complex functions $y_m$. In this class of states we have a complete answer.
+
+\begin{thm}\label{sector}
+In a round trap let $\kappa\leq g$. If $\kappa\leq\kappa_1$, then $f|0\rangle$ is the unique state of lowest energy, up to a phase, among the states with $\mathcal N$ atoms and $J\psi=0$. If $\kappa>\kappa_1$, then the lowest energy of these states is smaller than $E_0$. For the states which attain it, the density $Y=\rho-|\psi_0|^2$ of the atoms outside $|0\rangle$ satisfies in the norm of $L^2$
+\[
+ \|Y\|\leq\frac{\kappa-\kappa_1}\kappa\Big(\frac12+\frac1{2s(s+1)}-\frac\kappa{2g}\Big)^{-1}\|f^2\| ,
+\]
+so $Y\to0$ when $b$ varies, with $\mathcal N$ and $a-b$ fixed, and $\kappa$ decreases to $\kappa_1$.
+\end{thm}
+
+\begin{proof}
+First we show that, at every point,
+\[
+ |M|^2\leq\frac{2(s+1)}s\,\big(\rho\,Y-c\,Y^2\big) ,\qquad c=\frac12+\frac1{2s(s+1)} .
+\]
+We put $x_0=|y_0|$ and $x_j=(|y_j|^2+|y_{-j}|^2)^{1/2}$ for $j\geq1$, so that $Y=\sum_{j\geq1}x_j^2$. The matrix elements of $S_x+iS_y$ and the inequality of Cauchy and Schwarz give
+\[
+ (M_x^2+M_y^2)^{1/2}\leq\Big(\frac{2(s+1)}s\Big)^{1/2}\Big(x_0x_1+\sum_{j\geq1}\eta_jx_jx_{j+1}\Big) ,\qquad\eta_j^2=\frac{s(s+1)-j(j+1)}{2s(s+1)} .
+\]
+The square of the last bracket is at most $Y(x_0^2+\sum_j\eta_j^2x_j^2)$. Similarly $M_z^2\leq\frac1{s^2}\,Y\sum_jj^2x_j^2$. In the sum the coefficient of $Yx_j^2$, inside the factor $\frac{2(s+1)}s$, is $\eta_j^2+\frac{j^2}{2s(s+1)}=\frac12-\frac j{2s(s+1)}\leq1-c$. Since $x_0^2=\rho-Y$, this proves the inequality.
+
+The component $\psi_m$ has the winding number $-m$. For $m\neq0$ its centrifugal energy is at least the one of the winding number 1, so $\langle L\psi,\psi\rangle\geq\kappa_1\int f^2Y$. We use the identity for $E(\psi)-E_0$ in the proof of Theorem~\ref{small}, without the term $|\Pi M|^2$. Since $2\pi(a_d-b)\cdot\frac{2(s+1)}s=\kappa$, we obtain
+\begin{align*}
+ E(\psi)-E_0&\geq\kappa_1\int f^2Y+\frac g2\int(\rho-f^2)^2-\kappa\int\big(\rho\,Y-c\,Y^2\big)\\
+ &=(\kappa_1-\kappa)\int f^2Y+\frac g2\int\Big(\rho-f^2-\frac\kappa gY\Big)^2+\kappa\Big(c-\frac\kappa{2g}\Big)\int Y^2 .
+\end{align*}
+For $\kappa\leq g$ the last coefficient is positive. If $\kappa\leq\kappa_1$ all the terms are positive or zero, and $E(\psi)=E_0$ implies $Y=0$ and then $\rho=f^2$. So $\psi=\psi_0|0\rangle$ has the smallest energy $E_{a-b}$, and it is $f|0\rangle$ up to a phase. If $\kappa>\kappa_1$ we use the perturbation of Theorem~\ref{critical}. For the states with $E(\psi)\leq E_0$ we have $\kappa(c-\frac\kappa{2g})\|Y\|^2\leq(\kappa-\kappa_1)\|f^2\|\,\|Y\|$, and this is the last inequality.
+\end{proof}
+
+For europium the condition $\kappa\leq g$ is always satisfied, because $\kappa/g$ is a decreasing function of $b$, and for $b=0$ it is $\frac7{11}$. The program \texttt{sector.py} tests the inequality for the energy on random states. The theorem does not compare the cloud with the states which do not satisfy $J\psi=0$, for instance with the flower, or with the mixture of Theorem~\ref{mixed}. There the average of $J$ can be $0$, but the state is not an eigenvector.
+
+Now we consider all the small perturbations, in a spherical trap.
+
+\begin{thm}\label{stab}
+In a spherical trap, if $\kappa\leq\kappa_1$ then the second variation of the energy at $f|0\rangle$ is positive or zero for all the perturbations which are odd in $x$. If in addition $\kappa(1+3a_d/b)\leq\kappa_2$, where $\kappa_2$ is the lowest positive number such that $Lu=\kappa_2f^2u$ has an even solution, then it is positive or zero for all the perturbations.
+\end{thm}
+
+\begin{proof}
+The operator $L$ is positive or zero. So the only perturbations which can lower the energy are the ones which produce magnetization, and they are of the form $\delta=\big(\frac2{s(s+1)}\big)^{1/2}f(\alpha_xS_x+\alpha_yS_y)|0\rangle$, with real functions $\alpha_x,\alpha_y$. The projection on these perturbations has constant coefficients, so it commutes with $L$. Let $\alpha=(\alpha_x,\alpha_y,0)$. The magnetization is $\sqrt{2(s+1)/s}\,f^2\alpha$, and the second variation is
+\[
+ \langle L(f\alpha),f\alpha\rangle-\kappa\int f^4|\alpha|^2+\frac{3\kappa a_d}{a_d-b}\int|\Pi(f^2\alpha)|^2 .
+\]
+If $\alpha$ is odd, we neglect the last term. In a spherical trap we can use spherical harmonics, and the lowest value of $\langle Lu,u\rangle/\int f^2u^2$ on the odd functions is attained for the degree 1. It is also attained by a function $u(r,z)e^{i\varphi}$, so it is $\kappa_1$.
+
+The parities do not mix, so let $\alpha$ be even. We write $\alpha=c+n$, where $c$ is a constant and $\int f^4n=0$. Then $\langle L(f\alpha),f\alpha\rangle=\langle L(fn),fn\rangle\geq\kappa_2\int f^4|n|^2$. For the last term we use $\int|\Pi(f^2c)|^2=\frac13|c|^2\int f^4$, and the inequality
+\[
+ \int|\Pi(f^2\alpha)|^2\geq\Big(1-\frac b{a_d}\Big)\int|\Pi(f^2c)|^2-\Big(\frac{a_d}b-1\Big)\int|\Pi(f^2n)|^2 .
+\]
+The terms with $|c|^2$ cancel. What remains is at least $(\kappa_2-\kappa(1+3a_d/b))\int f^4|n|^2$.
+\end{proof}
+
+The even perturbations correspond to a uniform magnetization, with its flower, and they are dangerous only when $b$ is small, as in the previous section. When $\kappa$ crosses $\kappa_1$ the instability creates the vortex, in the following sense.
+
+\begin{thm}\label{branch}
+In a round harmonic trap we fix $\mathcal N$, $a_d$ and $a-b$, and we vary $b$. At the value of $b$ where $\kappa=\kappa_1$ there starts a smooth curve of stationary states
+\[
+ \psi_\epsilon=f|0\rangle+\frac{\epsilon u_1}{i\sqrt2}\,\big(e^{-i\varphi}|1\rangle-e^{i\varphi}|-1\rangle\big)+O(\epsilon^2) ,
+\]
+where $u_1>0$ is the minimizer in the definition of $\kappa_1$. They have $\mathcal N$ atoms, their magnetization is $\epsilon\sqrt{2(s+1)/s}\,fu_1\widehat\varphi+O(\epsilon^2)$, and it has no divergence.
+\end{thm}
+
+\begin{proof}
+We work in the real space of the states of Lemma~\ref{local}. The derivative of the energy at such a state belongs to the same space, because $B$ is a multiple of $\widehat\varphi$. By Lemma~\ref{local} the energy is a polynomial of degree 4 on the domain of the energy, so it is smooth. At $f|0\rangle$ the second derivative splits. It is positive on the components with $|m|\geq2$, and on the component $m=0$ with the constraint. On the components $m=\pm1$ it is $\langle Lue^{i\varphi},ue^{i\varphi}\rangle-\kappa\int f^2u^2$. At $\kappa=\kappa_1$ its kernel is spanned by $u_1$, because the lowest eigenfunction is positive and simple. The trap is confining, so the second derivative is a Fredholm operator of index $0$. The derivative with respect to $\kappa$ at $u_1$ is $-\int f^2u_1^2\neq0$. So we have a bifurcation from a simple eigenvalue, and the theorem of Crandall and Rabinowitz~\cite{CR} applies. The first order term is the element of the kernel.
+\end{proof}
+
+With the previous results this proves Theorem~\ref{C}. In the state $|1\rangle$ the atoms rotate in one direction, and in the state $|-1\rangle$ in the opposite one. There is no total current, but there is a current of spin.
+
+On which side of $\kappa_1$ is the curve? The change of $\epsilon$ into $-\epsilon$ reverses the circulation and does not change the energy. So the energy on the curve of the best states with a given $\epsilon$ is
+\[
+ E_0-A(\kappa-\kappa_1)\epsilon^2+B\epsilon^4+\ldots ,\qquad A=\int f^2u_1^2 .
+\]
+For $\kappa=\kappa_1\leq g$ we have $Y=\epsilon^2u_1^2+O(\epsilon^3)$, and the proof of Theorem~\ref{sector} gives $B\geq\kappa_1(c-\frac{\kappa_1}{2g})\int u_1^4>0$. So the vortices exist for $\kappa>\kappa_1$, where $\epsilon^2$ is proportional to $\kappa-\kappa_1$ and the gain of energy to its square. This is a continuous transition, of the usual type.
+
+The numerical ground states show the same. For $b=0.6\,a_d$, for instance, the equation $\kappa=\kappa_1$ gives the critical value $X_c=5.347$. If $X$ is smaller, the minimization gives an unmagnetized cloud. If $X$ is larger by $2$, $5$ and $10$ percent, then the quotient $\int|M|^2/\int\rho^2$ is $0.018$, $0.045$ and $0.085$, and the gain of energy divided by the square of $X/X_c-1$ is $0.100$, $0.096$ and $0.091$. The next picture shows the quotient $\int|M|^2/\int\rho^2$ as a function of $X/X_c$, for 3 values of $b/a_d$.
+
+\begin{center}
+\begin{tikzpicture}[x=6.4cm,y=7.2cm,>=stealth,font=\small]
+\draw[->] (.6,0)--(2.12,0) node[right] {$X/X_c$};
+\draw[->] (.6,0)--(.6,.53) node[above] {$\int|M|^2/\int\rho^2$};
+\foreach \x in {1,1.25,1.5,1.75,2} \draw (\x,.01)--(\x,-.01) node[below] {$\x$};
+\foreach \y in {.2,.4} \draw (.608,\y)--(.592,\y) node[left] {$\y$};
+\draw[black!45,dashed] (1,0)--(1,.5);
+\draw[magenta,very thick] (.6,0)--(1,0);
+\draw[brown,thick] plot[smooth] coordinates {(1,0) (1.05,.0471) (1.1,.0894) (1.2,.1621) (1.5,.3168) (2,.4651)};
+\draw[magenta,very thick] plot[smooth] coordinates {(1,0) (1.05,.0445) (1.1,.0845) (1.2,.1535) (1.5,.3012) (2,.4448)};
+\draw[blue,thick] plot[smooth] coordinates {(1,0) (1.05,.0382) (1.1,.0727) (1.2,.133) (1.5,.2652) (2,.3987)};
+\node[brown,right] at (2,.475) {$.3$}; \node[magenta,right] at (2,.438) {$.6$}; \node[blue,right] at (2,.396) {$.917$};
+\node at (.8,.12) {no magnetism}; \node at (1.62,.17) {vortex};
+\end{tikzpicture}
+\end{center}
+
+The last value corresponds to $b=55$. The 3 curves are almost the same, and near $X=X_c$ they are straight lines, so the magnetization grows as the square root of $X-X_c$.
+
+\section{A formula for the critical size}
+
+When $b$ is close to $a_d$ the number $\kappa$ is small and the critical cloud is large. Then $f$ is close to the profile of Thomas and Fermi, $f^2=\frac1g(\mu-U)$. We consider a harmonic trap with the frequencies $1,1,\lambda$. We scale the cloud to the unit ball $D$, by using the coordinates $x,y,\lambda z$ divided by $\sqrt{2\mu}$. Let $\nabla_\lambda=(\partial_1,\partial_2,\lambda\partial_3)$ and
+\[
+ \Lambda(\lambda)=\inf_u\frac{\int_D(1-|x|^2)\,|\nabla_\lambda u|^2}{\int_D(1-|x|^2)^2\,|u|^2} ,
+\]
+over the functions $u=u(r,z)e^{i\varphi}$ on $D$. First we need an inequality, which comes from the oscillations of the center of mass.
+
+\begin{lem}\label{kohn}
+Let $L'=L+2gf^2$. For all the functions $u=u(r,z)e^{i\varphi}$ we have
+\[
+ \Big(\int|u|^2\Big)^2\leq\langle Lu,u\rangle\,\langle L'u,u\rangle .
+\]
+In particular $\kappa_1\geq\sqrt{g^2+f(0)^{-4}}-g$.
+\end{lem}
+
+\begin{proof}
+Let $\alpha=rf$ and $\beta=-\partial_rf$. We have seen that $L(\alpha e^{i\varphi})=\beta e^{i\varphi}$. By differentiating $Lf=0$ with respect to $x$ and $y$ we also have $L'(\beta e^{i\varphi})=\alpha e^{i\varphi}$. Both functions are positive outside the axis. As in the proof of Theorem~\ref{critical}, by writing $u$ as a multiple of $\alpha$ or of $\beta$, we get
+\[
+ \langle Lu,u\rangle\geq\int\frac\beta\alpha\,|u|^2 ,\qquad\langle L'u,u\rangle\geq\int\frac\alpha\beta\,|u|^2 ,
+\]
+and the inequality of Cauchy and Schwarz gives the result. For the minimizer in the definition of $\kappa_1$, with $\int f^2|u|^2=1$, we have $\int|u|^2\geq f(0)^{-2}$, and so $\kappa_1(\kappa_1+2g)\geq f(0)^{-4}$.
+\end{proof}
+
+This closed formula is valid for all the sizes, but it is not sharp. For large clouds it gives the lower bound $2$ for the limit of $4\kappa_1\mu^2/g$, in all the round traps, and this is also what the minimum of $\phi$ gives in a spherical trap. For large clouds the precise result is as follows.
+
+\begin{thm}\label{limit}
+We have $4\kappa_1\mu^2/g\to\Lambda(\lambda)$ when $g\,\mathcal N\to\infty$.
+\end{thm}
+
+\begin{proof}
+We write $u=fh$. Since $Lf=0$ we have $\langle Lu,u\rangle=\frac12\int f^2|\nabla h|^2$. In the scaled coordinates, with $f^2=\frac\mu gw^2$, this gives
+\[
+ \Lambda':=\frac{4\kappa_1\mu^2}g=\inf_h\frac{\int w^2|\nabla_\lambda h|^2}{\int w^4|h|^2} .
+\]
+The function $w$ is the positive solution of $-\epsilon^2\Delta_\lambda w=(W-w^2)w$, with $\epsilon=\frac1{2\mu}$, $W=1-|x|^2$ and $\Delta_\lambda=\partial_1^2+\partial_2^2+\lambda^2\partial_3^2$. When $\epsilon\to0$ the function $w^2$ converges uniformly to $1-|x|^2$ on $D$ and to $0$ outside, and it decreases rapidly at infinity. Indeed, on a small ball where $c_1^2\leq W\leq c_2^2$ we can compare $w$ with the positive solutions of the same equation with constant $W$, namely with the one for $c_1^2$ which vanishes on the boundary, and with the one for $c_2^2$ which is infinite there. In the center they tend to $c_1$ and $c_2$. With polynomials $h$, which are dense, we get $\limsup\Lambda'\leq\Lambda(\lambda)$. For the other inequality let $h$ be the minimizer, with $\int w^4|h|^2=1$. By Lemma~\ref{kohn}, in the scaled variables we have
+\[
+ \Big(\int w^2|h|^2\Big)^2\leq\frac{\mu^2}{g^2}\,\kappa_1(\kappa_1+2g)=\frac{\Lambda'}4\Big(\frac{\Lambda'}{4\mu^2}+2\Big) ,
+\]
+and this is bounded. So for $\epsilon>0$ the integral of $w^4|h|^2$ over the points with $|x|>1-\epsilon$ is at most $\sup w^2\int w^2|h|^2$, which is $O(\epsilon)$ for $\mu$ large. Inside, $h$ is bounded in $H^1$ on compact sets, and a subsequence converges to a function $h_0$ with $\int_D(1-|x|^2)^2|h_0|^2=1$. By lower semicontinuity $\Lambda(\lambda)\leq\int_D(1-|x|^2)|\nabla_\lambda h_0|^2\leq\liminf\Lambda'$.
+\end{proof}
+
+The number $\Lambda(\lambda)$ is easy to compute, since polynomials are good test functions. With $u=x+iy$ we find $\Lambda(\lambda)\leq\frac{63}4$ for all $\lambda$. This is the limit of the mean value in the picture. The limit of the minimum is $2$, because Lemma~\ref{center} and its second equation at $y=0$ give $p(0)\geq(d^2+1)^{1/2}-d$ with $d=gf(0)^2\sim\mu$, and on the other hand $p(0)$ is smaller than the mean value of $p$ on every interval starting at $0$, which we know from the convergence of $w$.
+
+\begin{thm}\label{number}
+For the spherical trap we have $12.883<\Lambda(1)<12.884$.
+\end{thm}
+
+\begin{proof}
+The minimizer is of degree 1 in the spherical harmonics, so $u=(x+iy)h(\sigma)$ with $\sigma=|x|^2$. We have
+\[
+ -\nabla\cdot\big((1-|x|^2)\nabla u\big)=(x+iy)\,Th ,\qquad Th=-(1-\sigma)(4\sigma h''+10h')+2h+4\sigma h' .
+\]
+The upper bound is the quotient for a polynomial $h$ of degree 6 with rational coefficients. For the lower bound, as in the proof of Theorem~\ref{critical}, it is enough to have a polynomial $h>0$ on $[0,1]$ with $Th\geq12.883\,(1-\sigma)^2h$. Such a polynomial, also of degree 6, is found with linear programming by \texttt{constants.py}, and the 2 inequalities are checked with the algorithm of Sturm, in exact arithmetic.
+\end{proof}
+
+With $u=(x+iy)(1-\frac13\sigma)$ one already gets the lower bound $\frac{16}3$ by hand, and with 2 terms in $h$ the upper bound is $13.084$. The computed value is $\Lambda(1)=12.88331$.
+
+\begin{cor}\label{formula}
+In a round harmonic trap with frequencies $\omega,\omega,\lambda\omega$ and with $l=\sqrt{\hbar/m\omega}$, the critical number of atoms for the birth of the vortex satisfies, when $b\to a_d$,
+\[
+ \mathcal N_c\sim\frac l{15\,\lambda\,(a-b)}\left(\frac{\Lambda(\lambda)\,s\,(a-b)}{(s+1)(a_d-b)}\right)^{5/4} .
+\]
+The radius of the critical cloud, orthogonal to the axis, satisfies
+\[
+ R_c\sim\left(\frac{\Lambda(\lambda)\,s}{8\pi(s+1)(a_d-b)\,n}\right)^{1/2} ,
+\]
+where $n$ is the density in the center.
+\end{cor}
+
+\begin{proof}
+For fixed $\mathcal N$ the number $\kappa_1/g$ depends only on $g\mathcal N$, and it is bounded below by a positive constant when $g\mathcal N$ is bounded. So $g\mathcal N_c\to\infty$ when $\kappa\to0$. By Theorem~\ref{limit} the critical chemical potential satisfies $(2\mu)^2\sim\Lambda(\lambda)g/\kappa$ with $\omega=1$, and $g/\kappa=s(a-b)/((s+1)(a_d-b))$. The formula of Thomas and Fermi is $2\mu=(15\,\lambda\mathcal N(a-b))^{2/5}$, and this gives $\mathcal N_c$. The radius is $R_c=\sqrt{2\mu}$, and $\mu=gn$, so $R_c^2=2\mu^2/gn\sim\Lambda(\lambda)/2\kappa n$.
+\end{proof}
+
+
+With $\lambda=1$ this proves Theorem~\ref{D}. How good is the formula? In the next table we compare it, for europium in the trap of the experiment, where $\Lambda(\lambda)=13.025$, with the solution of the equation $\kappa=\kappa_1$ computed by \texttt{threshold.py}.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+\hline
+$b$, in Bohr radii&$0$&$20$&$40$&$50$&$55$&$57$&$58$\\
+\hline
+critical number&$436$&$669$&$1415$&$3064$&$6802$&$12419$&$20174$\\
+\hline
+formula&$329$&$520$&$1161$&$2657$&$6183$&$11600$&$19165$\\
+\hline
+\end{tabular}
+\end{center}
+
+So for these values the formula is correct within $10$ percent for $b\geq55$, and it has the right order of magnitude everywhere. The numbers for small $b$ concern only the stability of the unmagnetized cloud, because there the flower has a smaller energy.
+
+The trap does not have to be spherical, and the shape of the cloud has an influence. In Theorem~\ref{limit} the vortex turns around the axis of the trap, and it is made from the state $|0\rangle$. But the other unmagnetized clouds have the same energy, and one of them could become unstable before $f|0\rangle$. Let $\zeta$ be a vector with $\langle S\zeta,\zeta\rangle=0$, and choose the axes such that the real parts of $\langle S_i\zeta,S_j\zeta\rangle$ form a diagonal matrix, with entries $N_x,N_y,N_z$. Their sum is $s(s+1)=42$, and each of them is at most $s^2=36$. A perturbation of $f\zeta$ with the magnetization $f^2q$ costs at least the kinetic energy
+\[
+ \frac{s^2}8\sum_i\int f^2\,\frac{|\nabla q_i|^2}{N_i} ,
+\]
+by the same computation as in the proof of Theorem~\ref{stab}. For the state $|0\rangle$ we have $N=(21,21,0)$, which is good for a vortex in the plane of $x,y$. When $b\to a_d$, the magnetic forces are strong compared to $a_d-b$, so we must have $\Pi(f^2q)=0$. In the scaled coordinates, with $W=1-|x|^2$, it remains to minimize
+\[
+ \frac{s(s+1)}2\cdot\frac{\sum_iN_i^{-1}\int_DW\,|\nabla_\lambda q_i|^2}{\int_DW^2|q|^2} ,\qquad\nabla_\lambda\cdot(Wq)=0 ,
+\]
+over $q$ and over $\zeta$, with $q_i=0$ if $N_i=0$. The factor is such that for $|0\rangle$ the vortex around the axis gives $\Lambda(\lambda)$. The program \texttt{shape.py} looks for the minimum, with polynomials of degree 9, for a family of vectors $\zeta$ with $N_z\geq N_x\geq N_y$. The next picture shows the values for the 2 types of loops, around the axis of the trap and along this axis.
+
+\begin{center}
+\begin{tikzpicture}[x=5.6cm,y=.33cm,>=stealth,font=\small]
+\draw[->] (0,0)--(2.1,0) node[right] {$\lambda$};
+\draw[->] (0,0)--(0,18.5) node[above] {$\Lambda$};
+\foreach \x in {.5,1,1.5,2} \draw (\x,.2)--(\x,-.2) node[below] {$\x$};
+\foreach \y in {5,10,15} \draw (.015,\y)--(-.015,\y) node[left] {$\y$};
+\draw[magenta,thick,dashed] plot[smooth] coordinates {(0,9.87) (.02,9.99) (.05,10.15) (.1,10.43) (.15,10.68) (.2,10.92) (.3,11.36) (.4,11.73) (.5,12.04) (.6,12.29) (.7,12.49) (.8,12.65) (.9,12.78) (1,12.88)};
+\draw[magenta,very thick] plot[smooth] coordinates {(1,12.88) (1.1,12.97) (1.182,13.02) (1.3,13.09) (1.5,13.18) (2,13.31)};
+\draw[blue,very thick] plot[smooth] coordinates {(.05,6.08) (.1,6.35) (.15,6.62) (.2,6.863) (.3,7.292) (.4,7.74) (.5,8.283) (.6,8.945) (.7,9.736) (.8,10.66) (.9,11.71) (1,12.88)};
+\draw[blue,thick,dashed] plot[smooth] coordinates {(1,12.88) (1.1,14.19) (1.182,15.35) (1.3,17.17)};
+\fill (1,12.88) circle (1.8pt);
+\node[magenta] at (1.62,12) {vortex around the axis}; \node[blue] at (.84,7.2) {loops along the axis};
+\node[black!60] at (.22,-2.6) {long trap}; \node[black!60] at (1.8,-2.6) {flat trap};
+\end{tikzpicture}
+\end{center}
+
+For flat traps the vortex around the axis is the best one, and $\Lambda(\lambda)$ changes very little. For long traps the loops prefer to contain the axis. The internal state is then $|0\rangle$ with respect to an axis orthogonal to the trap, for $\lambda=1$, and it changes continuously with $\lambda$. When $\lambda\to0$ it approaches $(|6\rangle+|-6\rangle)/\sqrt2$, with $N=(3,3,36)$. The spins are up in one half of the cloud, and down in the other half, as in a pair of parallel magnets with opposite poles. Here is what we can prove about this limit. Let $\Lambda_2$ be the analogue of $\Lambda(1)$ for the unit disc. The program \texttt{constants.py} proves that $9.868<\Lambda_2<9.869$.
+
+\begin{prop}\label{long}
+When $\lambda\to0$ we have $\Lambda(\lambda)\to\Lambda_2$ for the vortex around the axis. For the loops along the axis the lowest value has an upper limit of at most $\frac{s+1}{2s}\,\Lambda_2$, and this is $5.757$ for $s=6$.
+\end{prop}
+
+\begin{proof}
+On the slice of the ball at the height $z$, which is a disc of radius $(1-z^2)^{1/2}$, the quotient without the derivative in $z$ is at least $\Lambda_2(1-z^2)^{-2}$, by scaling. So $\Lambda(\lambda)\geq\Lambda_2$. For the other inequality we multiply a function on the disc, with compact support, by a bump $\chi(z/\sqrt\lambda)$. The derivative in $z$ costs $O(\lambda)$.
+
+For the loops let $\zeta=(|s\rangle+|-s\rangle)/\sqrt2$, so $N=(\frac s2,\frac s2,s^2)$. We take $q_z=u(x,y)\,\chi(z/\sqrt\lambda)$, where $u$ is odd in $x$ and it has compact support in the disc, and $q_y=0$. Then $Wq_x=-\lambda\,\partial_z\int_{-\infty}^xWq_z\,dx'$ has compact support too, since $u$ is odd, and the divergence is $0$. The contribution of $q_x$ tends to $0$ with $\lambda$, and the rest tends to $\frac{s(s+1)}{2s^2}$ times the quotient of $u$ on the disc.
+\end{proof}
+
+So in a long trap the critical size is smaller. We tested this with a minimization in 3 dimensions, for $\lambda=\frac12$ and $b=0.8\,a_d$. In \texttt{checks.txt} the energy becomes smaller than $E_0$ when $\kappa/\kappa_1$ is between $0.66$ and $0.69$, where $\kappa_1$ is for the vortex around the axis, and the quotient of the 2 values in the picture is $0.688$. In a spherical trap the program also tries 300 other internal states, and none of them is better than $|0\rangle$. This is a numerical statement, and we do not have a proof.
+
+\section{Large clouds hide their magnetism}
+
+In a very large cloud the change of the direction of the spins costs almost nothing. For solid magnets the limit of large bodies was studied by DeSimone~\cite{DS}, and there the magnetization becomes a field without divergence. For the liquid this has a consequence for the density.
+
+\begin{thm}\label{large}
+Let $b<a_d$. In a harmonic trap, let $\psi$ be a ground state with $\mathcal N$ atoms, and let $f_*$ be the ground state of $E_{a-a_d}$ with $\mathcal N$ atoms. When $\mathcal N\to\infty$ the quotient $E(\psi)/E_{a-a_d}(f_*)$ tends to $1$, and the density of $\psi$, with the lengths divided by $\mathcal N^{1/5}$, has the same limit as $f_*^2$. Moreover,
+\[
+ \frac{\int\rho^2-|M|^2}{\int\rho^2}\to0 ,\qquad\frac{\int|\Pi M|^2}{\int\rho^2}\to0 ,\qquad\frac1{\mathcal N}\int M\to0 ,
+\]
+and the $3$ numbers are $O(\mathcal N^{-2/5})$, $O(\mathcal N^{-2/5})$ and $O(\mathcal N^{-1/5})$. So the spins are fully polarized in the mean, but the total magnetization per atom disappears.
+\end{thm}
+
+\begin{proof}
+We put $\psi(x)=\mathcal N^{1/5}\psi'(x/\mathcal N^{1/5})$, so that $\int|\psi'|^2=1$. As in the proof of Lemma~\ref{bounds}, the energy divided by $\mathcal N^{7/5}$ is
+\[
+ \int U\rho'+2\pi(a-a_d)\rho'^2+2\pi(a_d-b)(\rho'^2-|M'|^2)+6\pi a_d|\Pi M'|^2+\frac12\mathcal N^{-4/5}|\nabla\psi'|^2 .
+\]
+Let $e$ be the minimum of the first 2 terms. It is attained for the profile $\rho_*$ of Thomas and Fermi, which is a multiple of $1-\sum x_i^2/A_i^2$ on an ellipsoid, and there $U+4\pi(a-a_d)\rho_*=\mu_*$ is constant. With $\epsilon=\mathcal N^{-2/5}$ the energy is therefore $e+\mathcal D$, where
+\begin{align*}
+ \mathcal D&=2\pi(a-a_d)\int(\rho'-\rho_*)^2+\int(U-\mu_*)_+\,\rho'\\
+ &\quad+2\pi(a_d-b)\int\big(\rho'^2-|M'|^2\big)+6\pi a_d\int|\Pi M'|^2+\frac{\epsilon^2}2\int|\nabla\psi'|^2 .
+\end{align*}
+All the terms are positive or zero. We show that there are states with $\mathcal D=O(\epsilon)$.
+
+We use a helix. Let $\rho_\epsilon$ be the function $\rho_*$, changed only at the distance $\epsilon$ from the boundary, and then normalized, such that $\int|\nabla\sqrt{\rho_\epsilon}|^2=O(\log\frac1\epsilon)$ and $\int(\rho_\epsilon-\rho_*)^2=O(\epsilon^2)$. Let $\zeta_x$ be the state of spin $s$ in the direction $x$, and $\psi'=\sqrt{\rho_\epsilon}\,e^{-ikzS_z}\zeta_x$. Then
+\[
+ M'=\rho_\epsilon\,(\cos kz,\sin kz,0) ,\qquad|M'|=\rho' .
+\]
+The Fourier transform of $M'$ is the sum of the 2 translates of $\frac12\widehat{\rho_\epsilon}\,(e_x\mp ie_y)$ by $\pm k$ in the direction $z$. A frequency $\xi$ of $\rho_\epsilon$ goes to $\xi\pm ke_z$. The angle between this vector and the axis is small if $k$ is large, and the component of $e_x$ and of $e_y$ in this direction is at most $2|\xi|/k$. So $\int|\Pi M'|^2\leq Ck^{-2}\int|\nabla\rho_\epsilon|^2=O(k^{-2})$. The kinetic term is $O(\epsilon^2k^2)+O(\epsilon^2\log\frac1\epsilon)$, and with $k=\epsilon^{-1/2}$ we obtain $\mathcal D=O(\epsilon)$.
+
+So for the ground states $\mathcal D=O(\epsilon)$ too, and all its terms are $O(\epsilon)$. The first 2 terms give $\rho'\to\rho_*$ in $L^2$ and in $L^1$, and the next 2 give the first 2 limits. The function $f_*$ has the same limit, by the same argument without spin. For the last limit let $\chi$ be a smooth function with compact support, equal to $1$ in a neighborhood of the ellipsoid. Then
+\[
+ \int M'_i=\int\Pi M'\cdot\nabla(x_i\chi)+\int M'\cdot\nabla\big(x_i(1-\chi)\big) .
+\]
+The first integral is $O(\sqrt{\mathcal D})$. The gradient of $x_i(1-\chi)$ is bounded, and it vanishes near the ellipsoid. Outside, $U-\mu_*$ is larger than a positive constant, and $\int(U-\mu_*)_+\rho'\leq\mathcal D$, so the second integral is $O(\mathcal D)$.
+\end{proof}
+
+This proves Theorem~\ref{E}. Here is the helix, with the direction $z$ horizontal. The spins are orthogonal to this direction, and they turn quickly when we move along it, so that the stray fields of the different layers cancel.
+
+\begin{center}
+\begin{tikzpicture}[scale=.9,>=stealth,font=\small]
+\shade[inner color=black!25,outer color=white] (0,0) ellipse (5.6 and 1.75);
+\draw[black!45,dashed] (-5.6,0)--(5.6,0); \draw[->] (5.6,0)--(6.3,0) node[right] {$z$};
+\foreach \k in {-18,...,18} {\pgfmathsetmacro\t{\k*40}\pgfmathsetmacro\h{1.35*sqrt(1-(\k/21)^2)}
+ \draw[->,magenta,thick] ({.27*\k},0)--({.27*\k+.38*\h*sin(\t)},{\h*cos(\t)});}
+\draw[blue,<->] (-1.215,-1.95)--(1.215,-1.95) node[midway,below] {$2\pi/k$};
+\end{tikzpicture}
+\end{center}
+
+The helix is not the best state. In a round trap the vortex has $\mathcal D=O(\epsilon^2\log\frac1\epsilon)$, as we will see in Section 9, so for the ground states the first 2 numbers in the theorem are $O(\mathcal N^{-4/5}\log\mathcal N)$. In words, the dipoles contribute an attraction with scattering length $-a_d$ in all the directions, and this is the best value which is possible. A polarized gas reaches it only in an infinitely long trap. The total magnetization of the large cloud is very small compared with $\mathcal N$, so there is almost no magnetic field outside. The only sign of its magnetism is its size.
+
+To see this on examples, we define the effective scattering length of a cloud as the scattering length of the gas without spin which has the same energy, for the same number of atoms and in the same trap. In the next picture we have it for europium in the trap of the experiment, for the vortex state, with $\mathcal N$ on a logarithmic scale. For $b=0$ the first part of the curve, with less than 970 atoms, is not a ground state and it is not drawn.
+
+With all the spins parallel, the length would be close to $110$, because this trap is almost spherical. So after the formation of the vortex a cloud of 50000 atoms becomes smaller, as if the scattering length changed from $110$ to $53$ or $56$. The mean radius, in the sense of the average of the squares, is then smaller by 13.5 percent, according to \texttt{radius.py}. If we compare with a real polarized gas, with its small deformation, the change is about 12 percent. The curve for $b=55$ is almost flat, and here the size does not tell much about the magnetism.
+
+\begin{center}
+\begin{tikzpicture}[x=3.7cm,y=.064cm,>=stealth,font=\small]
+\draw[->] (2.95,40)--(5.95,40) node[right] {$\mathcal N$};
+\draw[->] (2.95,40)--(2.95,118) node[above] {effective length};
+\foreach \x/\t in {3/10^3,4/10^4,5/10^5} \draw (\x,40.8)--(\x,39.2) node[below] {$\t$};
+\foreach \y in {50,60,80,100} \draw (2.965,\y)--(2.935,\y) node[left] {$\y$};
+\draw[black!45,dashed] (2.95,50)--(5.85,50); \node at (5.5,46) {$a-a_d$};
+\draw[black!45,dashed] (2.95,110)--(5.85,110); \node at (5.3,106) {$a$};
+\draw[magenta,very thick] plot[smooth] coordinates {(3,99.25) (3.301,86.51) (3.477,80) (3.699,73.14) (3.845,69.39) (4,66.01) (4.301,60.92) (4.699,56.45) (5,54.27) (5.301,52.8) (5.699,51.57)};
+\draw[blue,very thick] plot coordinates {(3,55) (3.833,55) (3.9,54.93) (4,54.8) (4.15,54.4) (4.301,53.96) (4.5,53.35) (4.699,52.78) (5,52.04) (5.301,51.46) (5.699,50.9)};
+\fill[blue] (3.833,55) circle (1.7pt);
+\node[magenta] at (3.75,83) {$b=0$}; \node[blue] at (3.35,60) {$b=55$};
+\end{tikzpicture}
+\end{center}
+
+
+\section{The 4 states of the magnet}
+
+We describe now the picture in the introduction. The computations are made with 2 programs. The first one, \texttt{cloud.py}, is for round traps, and it finds the state of lowest energy among those with a fixed total angular momentum $j$ about the axis. This means $\psi_m=u_m(r,z)e^{i(j-m)\varphi}$ for each component. The second one, \texttt{space.py}, is in 3 dimensions, and it does not assume any symmetry. Both use products of Hermite and Laguerre functions, and the magnetic energy is computed in the Fourier space.
+
+The computer finds 4 types of ground states.
+
+\smallskip
+(1) The \emph{unmagnetized cloud}, with the energy $E_0$, for all the vectors $\zeta$ with $\langle S\zeta,\zeta\rangle=0$.
+
+(2) The \emph{vortex} of Section 5, with $j=0$. The atoms on the axis are in the state $|0\rangle$, and around it the spins are tangent to circles.
+
+(3) The \emph{flower}, with $j=6$. It is almost completely polarized. At all the points computed in this region the average of $S_z$ is larger than $5.97$.
+
+(4) The \emph{mixture} of spins up and down. Near the origin it is $\cos\theta\,|6\rangle+\sin\theta\,|-6\rangle$, multiplied by the lowest function of the trap, as in Theorem~\ref{mixed}. This is a coherent superposition, and not 2 separated gases.
+\smallskip
+
+The first 3 states have axial symmetry, and they correspond to the ones that are known for spin 1, see~\cite{KSU,KU}. The third state in~\cite{KSU} is a vortex with $j=s$, called chiral. For spin 6 it costs too much kinetic energy, because the state with all the spins on circles has the energy $(j^2+\frac s2)/2r^2$ per atom at the distance $r$ from the axis, and this is 13 times larger for $j=6$ than for $j=0$. We will meet it in the next section. The mixture is a surprise, and we found it only with the second program. It wins in a small region, with $0<b<0.17\,a_d$. When $b$ increases from the flower, all the atoms receive a small component $|-6\rangle$, so the magnetization becomes smaller without any rotation of the spins, and the stray field is reduced too. Here is the average spin of the mixture for $X=2$, that is, for 490 atoms of europium in a trap of 110 Hz.
+
+\begin{center}
+\begin{tikzpicture}[x=70cm,y=.62cm,>=stealth,font=\small]
+\draw[->] (0,0)--(.172,0) node[right] {$b/a_d$};
+\draw[->] (0,0)--(0,7) node[above] {average spin};
+\foreach \x in {.05,.1,.15} \draw (\x,.1)--(\x,-.1) node[below] {$\x$};
+\foreach \y in {2,4,6} \draw (.0008,\y)--(-.0008,\y) node[left] {$\y$};
+\draw[brown,very thick] (0,5.996)--(.0374,5.996); \draw[brown,very thick] plot[smooth] coordinates {(.0374,5.996) (.04,5.911) (.05,5.572) (.06,5.219) (.07,4.851) (.08,4.463) (.09,4.05) (.1,3.602) (.11,3.105) (.12,2.53) (.13,1.805) (.137,1.05) (.14,.452) (.1407,0)}; \draw[brown,very thick] (.1407,0)--(.165,0);
+\draw[black!45,dashed] (.0374,0)--(.0374,6.6) (.1407,0)--(.1407,6.6);
+\node at (.018,3) {flower}; \node at (.075,2) {mixture}; \node at (.156,1.2) {none};
+\end{tikzpicture}
+\end{center}
+
+The square of the average spin is almost a linear function of $b$, and both ends are continuous transitions, as in Theorem~\ref{mixed}. The 2 lines which bound the mixture have the same slope at the origin. Their distance, divided by $X^2$, is $0.103$, $0.083$ and $0.062$ for $X=0.1$, $0.25$ and $0.5$, and the limit is $\tau_+-\tau_-=0.123$. The computed values of $b/a_dX$ on the upper line are $0.133$, $0.116$ and $0.086$ for $X=0.05$, $0.25$ and $1$, and on the line where the flower and the unmagnetized cloud have the same energy, which is between the 2 others, they are $0.137$ for $X=0.01$ and $0.135$ for $X=0.02$. The limit is $t_6=0.1388$.
+
+The 4 regions meet in 2 triple points. The mixture, the vortex and the unmagnetized cloud meet at about $X=2.40$ and $b=0.16\,a_d$. The mixture, the flower and the vortex meet at about $X=3.7$, very close to $b=0$. The transitions from the vortex to the flower and to the mixture are discontinuous, and they are found by comparing energies. For $b<0$ the flower survives longer, because the contact force helps to keep the spins polarized, and the core of the vortex costs more. Still, by Theorem~\ref{large} the flower is destroyed at some size for every $b$.
+
+Let us look at the vortex in more detail. The next picture shows $|M|/\rho$ in the plane $z=0$, for europium with $b=55$ in the trap of the experiment, against the distance $r$ to the axis in micrometers. Each curve ends at the boundary of the cloud.
+
+\begin{center}
+\begin{tikzpicture}[x=1.95cm,y=4.4cm,>=stealth,font=\small]
+\draw[->] (0,0)--(5.6,0) node[right] {$r$};
+\draw[->] (0,0)--(0,1.12) node[above] {$|M|/\rho$};
+\foreach \x in {1,2,3,4,5} \draw (\x,.015)--(\x,-.015) node[below] {$\x$};
+\foreach \y in {.5,1} \draw (.04,\y)--(-.04,\y) node[left] {$\y$};
+\draw[brown,thick] plot[smooth] coordinates {(0,0) (.312,.0583) (.652,.115) (.994,.159) (1.337,.188) (1.683,.203) (2.031,.2075) (2.383,.206) (2.74,.204) (2.981,.202)};
+\draw[brown,very thick] plot[smooth] coordinates {(0,0) (.196,.132) (.418,.27) (.642,.386) (.865,.4765) (1.089,.543) (1.315,.588) (1.654,.628) (1.996,.644) (2.341,.645) (2.691,.641) (3.165,.634)};
+\draw[blue,very thick] plot[smooth] coordinates {(0,0) (.19,.208) (.405,.412) (.621,.566) (.838,.672) (1.055,.741) (1.272,.786) (1.491,.815) (1.821,.84) (2.264,.852) (2.714,.852) (3.172,.847) (3.521,.844)};
+\draw[magenta,thick] plot[smooth] coordinates {(0,0) (.176,.261) (.377,.5025) (.578,.667) (.779,.768) (.981,.83) (1.183,.869) (1.487,.902) (1.895,.925) (2.411,.937) (2.934,.94) (3.467,.937) (4.124,.933)};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,0) (.0675,.142) (.243,.462) (.419,.675) (.596,.7955) (.773,.863) (.95,.902) (1.305,.943) (1.84,.9685) (2.561,.981) (3.294,.985) (4.235,.985) (5.216,.9825)};
+\node[right] at (3,.2) {$7000$}; \node[right] at (3.18,.63) {$10000$}; \node[right] at (3.54,.83) {$20000$}; \node[right] at (4.14,.915) {$50000$}; \node[right] at (5.2,.99) {$200000$};
+\end{tikzpicture}
+\end{center}
+
+The core of the vortex contains unmagnetized atoms, and not a hole in the density. Its radius becomes smaller when the density grows, and it is about half a micrometer for the numbers of the experiment.
+
+Are there other ground states? We cannot prove that there are none. We made a survey with \texttt{survey.py}, for 63 pairs $(X,b)$ with $1\leq X\leq20$ and $-0.5\leq b/a_d\leq0.9$. For each pair the energy was minimized in 3 dimensions from 11 initial states of different types, some of them random. The lowest energy was always the one of the 4 states above, up to the error of the truncation, which is about $10^{-5}$. The point where the mixture wins, with $X=2$ and $b=0.1\,a_d$, was found also from a random initial state. With the restarts in \texttt{checks.py}, for clouds up to $X=45$, the conclusion is the same.
+
+\section{From spin to rotation}
+
+At the beginning of the experiment~\cite{Ma} all the spins are parallel, and then the magnetic field is lowered almost to $0$. In a round trap, and with a field along the axis, the total angular momentum about the axis is conserved. More precisely, the operator $J=S_z-i\partial_\varphi$ commutes with the equation of motion, so a cloud which starts with $J\psi=j\psi$ keeps this property at all times. The initial state has $j=6$, or $j=-6$ if we reverse the field. The ground state of large clouds has $j=0$. So in a perfect trap the gas cannot reach it, and we have to look at the state of lowest energy with $J\psi=6\psi$. If $\langle S_z\rangle$ is the average spin per atom, then the average orbital momentum is
+\[
+ \langle L_z\rangle=6-\langle S_z\rangle .
+\]
+
+This is the Einstein-de Haas effect. How much of the spin can become rotation? In the limit all of it.
+
+\begin{thm}\label{edh}
+Let $b<a_d$, and consider the states of lowest energy with $J\psi=j\psi$, in a round harmonic trap, with $j$ fixed. When $\mathcal N\to\infty$ all the limits in Theorem~$\ref{large}$ hold for these states. The first $2$ numbers are now $O(\mathcal N^{-4/5}\log\mathcal N)$. In particular $\langle S_z\rangle\to0$ and $\langle L_z\rangle\to j$.
+\end{thm}
+
+\begin{proof}
+The lower bound for the energy is the same. For the upper bound we need states with $J\psi=j\psi$. Let $\xi=\sum_m\xi_m|m\rangle$ be the state of spin $s$ in the direction $y$, and let
+\[
+ \psi'=\sqrt{\rho_\epsilon}\,\sum_m\xi_m\,e^{i(j-m)\varphi}|m\rangle ,
+\]
+where $\rho_\epsilon(r,z)$ is as in the proof of Theorem~\ref{large}, but changed also near the axis, for $r<\epsilon$, in order to vanish there. The rotation by the angle $\varphi$ sends the direction $y$ to $\widehat\varphi$, so the magnetization is $\rho_\epsilon\widehat\varphi$, without divergence. The integral of $|\nabla\psi'|^2$ is $O(\log\frac1\epsilon)$, near the boundary and near the axis, so $\mathcal D=O(\epsilon^2\log\frac1\epsilon)$. The rest of the proof is identical. The last statement follows from $\frac1{\mathcal N}\int M_z\to0$.
+\end{proof}
+
+So in a large cloud the magnet stops being a magnet, and it becomes a rotating fluid, with 6 units of angular momentum per atom. But the convergence is slow. The next picture shows the average spin for europium in the trap of the experiment, for $b=55$ in magenta and for $b=0$ in blue, computed with \texttt{rotation.py}.
+
+\begin{center}
+\begin{tikzpicture}[x=5.2cm,y=.78cm,>=stealth,font=\small]
+\draw[->] (2.95,0)--(5.15,0) node[right] {$\mathcal N$};
+\draw[->] (2.95,0)--(2.95,6.7) node[above] {average spin};
+\foreach \x/\t in {3/1000,3.699/5000,4/10000,4.699/50000,5/100000} \draw (\x,.09)--(\x,-.09) node[below] {$\t$};
+\foreach \y in {2,4,6} \draw (2.962,\y)--(2.938,\y) node[left] {$\y$};
+\draw[blue,thick] plot[smooth] coordinates {(3,5.988) (3.301,5.965) (3.477,5.934) (3.602,5.895) (3.699,5.848) (3.778,5.768) (3.845,5.652) (3.903,5.543) (3.954,5.437) (4,5.334) (4.079,5.135) (4.146,4.946) (4.23,4.682) (4.301,4.441) (4.398,4.094) (4.544,3.563) (4.699,3.026) (4.845,2.562) (5,2.124)};
+\draw[magenta,very thick] plot[smooth] coordinates {(3,5.987) (3.301,5.963) (3.477,5.923) (3.602,5.857) (3.699,5.75) (3.778,5.601) (3.845,5.485) (3.903,5.385) (3.954,5.293) (4,5.204) (4.079,5.038) (4.146,4.881) (4.23,4.655) (4.301,4.439) (4.398,4.103) (4.544,3.562) (4.699,3.01) (4.845,2.554) (5,2.09)};
+\draw[black!45,dashed] (4.699,0)--(4.699,3.02)--(2.95,3.02);
+\fill (4.699,3.02) circle (1.7pt);
+\node at (3.6,2.6) {half of the spin is rotation};
+\end{tikzpicture}
+\end{center}
+
+For small clouds we have the flower, and the orbital momentum is small. Then the flower breaks another symmetry. For the flower there is a plane of symmetry containing the axis, and the spins open without turning around the axis. Above a second critical size the spins begin to turn, clockwise or counterclockwise, and this is the chiral vortex of~\cite{KSU}. This happens between 5000 and 6000 atoms for $b=0$, and between 4000 and 5000 for $b=55$. The chirality is chosen spontaneously, and the state has a real current. For $b=0$ and 50000 atoms the spins are vertical on the axis, they make an angle of 45 degrees with it at the distance of $1.3$ micrometers, and they are almost horizontal at the boundary.
+
+Here are the 2 vortices with 50000 atoms, seen from above, in the plane $z=0$. The arrows are the components of $M/\rho$ in the plane. At left we have the ground state, with $j=0$ and $b=55$, where the spins become shorter near the center. At right we have the chiral vortex, with $j=6$ and $b=0$, where the spins near the center point towards the reader, and this component is in magenta.
+
+\begin{center}
+\begin{tikzpicture}[scale=.6,>=stealth,font=\small]
+\begin{scope}
+\shade[inner color=black!22,outer color=white] (0,0) circle (4.3);
+\foreach \r/\n/\v in {.6/5/.68,1.3/9/.885,2.1/13/.93,2.9/17/.94,3.6/21/.935}{
+ \foreach \k in {1,...,\n} {\pgfmathsetmacro\a{360*\k/\n}\draw[->,blue,thick] ({\r*cos(\a)+.42*\v*sin(\a)},{\r*sin(\a)-.42*\v*cos(\a)})--({\r*cos(\a)-.42*\v*sin(\a)},{\r*sin(\a)+.42*\v*cos(\a)});}}
+\node at (0,-4.8) {$j=0$};
+\end{scope}
+\begin{scope}[shift={(11.5,0)}]
+\shade[inner color=black!22,outer color=white] (0,0) circle (4.3);
+\foreach \q in {.2,.4,...,3} \fill[magenta,opacity=.06] (0,0) circle (\q);
+\foreach \r/\n/\v in {.6/5/.36,1.3/9/.7,2.1/13/.915,2.9/17/.98,3.6/21/.99}{
+ \foreach \k in {1,...,\n} {\pgfmathsetmacro\a{360*\k/\n}\draw[->,blue,thick] ({\r*cos(\a)+.42*\v*sin(\a)},{\r*sin(\a)-.42*\v*cos(\a)})--({\r*cos(\a)-.42*\v*sin(\a)},{\r*sin(\a)+.42*\v*cos(\a)});}}
+\node at (0,-4.8) {$j=6$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+For 50000 atoms the average spin is $3.03$ for $b=0$ and $3.01$ for $b=55$. So half of the angular momentum of the magnet is in the rotation of the gas, and the 2 curves are close to each other because this is mainly a matter of geometry. The energy per atom is $177$ Hz above the vortex with $j=0$, for $b=55$. So the gas stays at this energy only because of the symmetry of the trap. We did not test its stability.
+
+There is one more conserved quantity. The energy does not change if we replace $\psi(x)$ by $\psi(-x)$. The cloud with parallel spins is even for this symmetry, so in a perfect trap it remains even at all times. Then the components $M_r$ and $M_\varphi$ are odd functions of $z$, and the 2 halves of the cloud must turn in opposite directions, if they turn. The chiral vortex above is not even, and it can appear only with the help of small perturbations, which break the symmetry and grow. The program \texttt{parity.py} computes the states of lowest energy with $j=6$ which are even. For 50000 atoms the energy per atom is higher than for the chiral vortex, by $5$ Hz for $b=55$ and by $26$ Hz for $b=0$, and the average spin is $3.1$ and $3.2$. For $b=55$ this state does not turn at all, and for $b=0$ its 2 halves turn in opposite directions. In the next table we have the average spins of the chiral vortex and of the even state, and the difference of energy per atom.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+atoms&$5000$&$10000$&$20000$&$50000$&$100000$\\
+\hline
+lowest state, $b=55$&$5.75$&$5.20$&$4.44$&$3.01$&$2.11$\\
+\hline
+even state, $b=55$&$5.76$&$5.20$&$4.47$&$3.12$&$2.11$\\
+\hline
+difference, in Hz&$0.0$&$0.1$&$0.3$&$4.9$&$9.2$\\
+\hline
+lowest state, $b=0$&$5.85$&$5.33$&$4.44$&$3.03$&$2.12$\\
+\hline
+even state, $b=0$&$5.85$&$5.55$&$4.92$&$3.23$&$2.19$\\
+\hline
+difference, in Hz&$0.0$&$1.7$&$10.2$&$26.0$&$30.2$\\
+\hline
+\end{tabular}
+\end{center}
+
+So the symmetry $x\to-x$ becomes important only in large clouds, and it matters more when $b$ is small.
+
+\section{The experiment in Tokyo}
+
+In the experiment~\cite{Ma} the cloud has about 50000 atoms in a trap of 110, 110 and 130 Hz. The magnetic field was $2.6$ nT during the relaxation, with an error of at most $1$ nT, and the atoms were observed for 40 milliseconds. The spins turned over, the components with smaller spin had the shape of rings, and the vortices were seen by interference. This is about the motion, and our results are about the states of lowest energy. We discuss what they mean for this gas.
+
+{\em The critical number.} The next picture shows the critical number of atoms as a function of $b$, in the trap of the experiment, with the formula of Corollary~\ref{formula} as a dashed line. For small $b$ the curve is only the limit of stability of the unmagnetized cloud.
+
+With $b=55$ the critical number is 6800. It is sensitive to the constants. The value of $b$ is a fit, and its error is not known. If we keep $b=\frac a2$ and we use the error $a=110(4)$ from~\cite{Mi}, then $b$ goes from $53$ to $57$ and the critical number from about 4500 to 12600. If $a_d$ is computed from the magnetic moment of $6.977$ Bohr magnetons, we get $59.4$ instead of $60$, and the critical number becomes 7900. In all these cases the experiment is above the critical size. The reason is the difference $a_d-b$ in the formula of Corollary~\ref{formula}, which appears with the power $-\frac54$. Between $b=54$ and $b=56$ this difference goes from $6$ to $4$ Bohr radii, and the critical number from 5500 to 8800. This sensitivity can be useful. By changing the number of atoms one can cross the line, and since $\mathcal N_c$ varies so fast, even a rough determination of $\mathcal N_c$ would give $a_d-b$ with a precision of 1 or 2 Bohr radii. This would be a measurement of the spin forces of europium which does not depend on the simulation of the motion.
+
+\begin{center}
+\begin{tikzpicture}[x=.17cm,y=2.15cm,>=stealth,font=\small]
+\fill[magenta!12] (0,2.64)--(5,2.679)--(10,2.723)--(15,2.771)--(20,2.826)--(25,2.887)--(30,2.959)--(35,3.045)--(40,3.151)--(45,3.289)--(48,3.397)--(50,3.486)--(52,3.597)--(54,3.741)--(55,3.833)--(56,3.946)--(57,4.094)--(58,4.305)--(58.5,4.456)--(59.2,5)--(0,5)--cycle;
+\draw[->] (0,2.4)--(67,2.4) node[right] {$b$};
+\draw[->] (0,2.4)--(0,5.12) node[above] {$\mathcal N_c$};
+\foreach \x in {10,20,30,40,50,60} \draw (\x,2.43)--(\x,2.37) node[below] {$\x$};
+\foreach \y/\t in {3/10^3,4/10^4,5/10^5} \draw (.4,\y)--(-.4,\y) node[left] {$\t$};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,2.64) (5,2.679) (10,2.723) (15,2.771) (20,2.826) (25,2.887) (30,2.959) (35,3.045) (40,3.151) (45,3.289) (48,3.397) (50,3.486) (52,3.597) (54,3.741) (55,3.833) (56,3.946) (57,4.094) (58,4.305) (58.5,4.456)};
+\draw[magenta,thick,dashed] plot[smooth] coordinates {(0,2.517) (10,2.606) (20,2.716) (30,2.859) (40,3.065) (45,3.213) (48,3.329) (50,3.424) (52,3.542) (54,3.694) (55,3.791) (56,3.91) (57,4.064) (58,4.282) (58.5,4.438)};
+\draw[black!50,dashed] (60,2.4)--(60,5) node[above] {$a_d$};
+\draw[blue,thick] (0,4.699)--(59,4.699); \node[blue] at (18,4.8) {the experiment}; \fill[blue] (55,4.699) circle (2pt);
+\node[magenta] at (30,4.1) {vortex}; \node at (50,2.75) {no magnetism};
+\end{tikzpicture}
+\end{center}
+
+
+{\em How to make the vortex.} In a round trap the experiment cannot reach the state with $j=0$, if it starts with parallel spins. But it could start with all the atoms in the state $|0\rangle$, with respect to the axis of the trap, as proposed in~\cite{LS} for the droplets. For atoms of spin 1 the growth of the magnetization from this state was studied in~\cite{HS}. This is an unmagnetized cloud with $j=0$, and above the critical size it is unstable. The equations for the perturbation in Section 5 give the speed of this process.
+
+\begin{prop}\label{growth}
+In a round trap let $\psi=e^{-i\mu t}(f|0\rangle+\delta)$ with
+\[
+ \delta=\frac{\alpha+i\beta}{i\sqrt2}\,\big(e^{-i\varphi}|1\rangle-e^{i\varphi}|-1\rangle\big) ,
+\]
+where $\alpha,\beta$ are real functions of $r,z,t$. The linear equations are $\partial_t\alpha=L\beta$ and $\partial_t\beta=-(L-\kappa f^2)\alpha$, with $L$ acting on the functions with the factor $e^{i\varphi}$. For $\kappa>\kappa_1$ there is a solution which grows as $e^{\gamma t}$, where $-\gamma^2$ is the lowest eigenvalue of $L(L-\kappa f^2)$.
+\end{prop}
+
+\begin{proof}
+As in the proof of Theorem~\ref{critical}, the magnetization produced by $\alpha$ is $\sqrt{2(s+1)/s}\,f\alpha\,\widehat\varphi$. For the function $\beta$ the 2 contributions to $M_x+iM_y$ cancel. So the second derivative of the energy is $L-\kappa f^2$ on $\alpha$ and $L$ on $\beta$, and this gives the equations. On these functions $L$ is strictly positive, and $L(L-\kappa f^2)$ has the same eigenvalues as $L^{1/2}(L-\kappa f^2)L^{1/2}$. This operator has a negative eigenvalue exactly for $\kappa>\kappa_1$.
+\end{proof}
+
+For europium in the trap of the experiment, with $b=55$, the program \texttt{growth.py} gives the following times $1/\gamma$. The number of atoms in the states $|\pm1\rangle$ grows as $e^{2\gamma t}$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+atoms&$7000$&$8000$&$10000$&$20000$&$50000$&$100000$\\
+\hline
+growth time, in milliseconds&$32$&$14$&$9.3$&$6.0$&$3.7$&$2.1$\\
+\hline
+\end{tabular}
+\end{center}
+
+For $b=0$ and 50000 atoms the time is $0.3$ milliseconds. So the speed depends strongly on $b$, and this gives a second method to measure it. The times are short compared with the 40 milliseconds of the experiment. But the vortex has to grow from a very small perturbation, so it is visible only after several such times. Also the cloud loses atoms, and this has to be compared with the growth. In~\cite{Ma} about 40 percent of the atoms were lost during this time.
+
+Below the critical size, and without field, nothing should happen in the class of Proposition~\ref{growth}. The perturbation oscillates, and its frequency goes to $0$ at the critical size. For small $\kappa_1-\kappa$ we have
+\[
+ \omega^2\simeq(\kappa_1-\kappa)\,\frac{\int f^2u_1^2}{\langle L^{-1}u_1,u_1\rangle} ,
+\]
+and for $b=55$ the frequency is $30$, $17$ and $6$ Hz for 3000, 5000 and 6500 atoms. This slow oscillation announces the vortex, and it can be used to find the critical size from below. The next picture shows the frequency $\omega/2\pi$ in blue, and the rate $\gamma/2\pi$ in magenta, as functions of the number of atoms.
+
+\begin{center}
+\begin{tikzpicture}[x=.75cm,y=.085cm,>=stealth,font=\small]
+\draw[->] (0,0)--(15.9,0) node[right] {$\mathcal N$};
+\draw[->] (0,0)--(0,50) node[above] {Hz};
+\foreach \x/\t in {5/5000,10/10000,15/15000} \draw (\x,1)--(\x,-1) node[below] {$\t$};
+\foreach \y in {20,40} \draw (.1,\y)--(-.1,\y) node[left] {$\y$};
+\draw[blue,very thick] plot[smooth] coordinates {(1.5,45.42) (2,39.07) (2.5,34.08) (3,29.93) (3.5,26.3) (4,23) (4.5,19.91) (5,16.9) (5.5,13.83) (6,10.49) (6.4,7.235) (6.7,3.577) (6.8,.486) (6.802,0)};
+\draw[magenta,very thick] plot[smooth] coordinates {(6.802,0) (6.9,3.469) (7,4.901) (7.3,7.641) (7.7,10.04) (8.2,12.22) (9,14.76) (10,17.06) (11,18.82) (12,20.22) (13.5,21.91) (15,23.26)};
+\draw[black!45,dashed] (6.802,0)--(6.802,46);
+\node[blue] at (4.6,33) {oscillation}; \node[magenta] at (11,28) {growth}; \node[right] at (6.9,42) {critical number};
+\end{tikzpicture}
+\end{center}
+
+Near the critical number both curves behave as the square root of the distance to it.
+
+Above the critical size there are other perturbations which can grow too. In particular those which are odd in $z$, with opposite circulations in the 2 halves of the cloud, become unstable between 20000 and 30000 atoms for $b=55$. In the program they are always slower than the vortex, and the times for 50000 atoms are $4.3$ and $3.7$ milliseconds.
+
+{\em What can be seen.} In the vortex with 50000 atoms and $b=55$ the fraction of the atoms in the state $|0\rangle$, with respect to the axis, is $0.53$, and it is $0.20$ in each of the states $|\pm1\rangle$ and $0.03$ in each of the states $|\pm2\rangle$. For $b=0$ these numbers are $0.29$, $0.21$ and $0.10$, and each of the states $|\pm3\rangle$ has $0.03$. The state $|0\rangle$ is in the center and the state $|m\rangle$ has a vortex of order $|m|$, so it has the shape of a ring. The components $m$ and $-m$ rotate in opposite directions, and this can be tested with the interferometer of~\cite{Ma}. For the unmagnetized cloud all the components would have the same shape, and no vortices. Here are these fractions, for $b=55$ in magenta and for $b=0$ in blue.
+
+\begin{center}
+\begin{tikzpicture}[x=1.15cm,y=6.2cm,>=stealth,font=\small]
+\draw (-4.7,0)--(4.7,0) node[right] {$m$};
+\draw[->] (-4.7,0)--(-4.7,.6) node[above] {fraction};
+\foreach \y in {.2,.4} \draw (-4.64,\y)--(-4.76,\y) node[left] {$\y$};
+\foreach \m in {-4,...,4} \node[below] at (\m,0) {$\m$};
+\foreach \m/\p in {-3/.002,-2/.030,-1/.203,0/.529,1/.203,2/.030,3/.002} \fill[magenta] ({\m-.34},0) rectangle ({\m-.02},\p);
+\foreach \m/\p in {-4/.007,-3/.033,-2/.103,-1/.214,0/.286,1/.214,2/.103,3/.033,4/.007} \fill[blue] ({\m+.02},0) rectangle ({\m+.34},\p);
+\node[magenta] at (2.9,.45) {$b=55$}; \node[blue] at (2.9,.36) {$b=0$};
+\end{tikzpicture}
+\end{center}
+
+{\em The magnetic field.} A field of 1 nT corresponds to an energy of 16 Hz per unit of spin, and for $b=55$ this is comparable with the energy that the vortex gains. What does a weak field along the axis change? There are 2 different questions.
+
+The first one is about the growth from $|0\rangle$. Let $p$ be the energy of the field per unit of spin. For the perturbations with $J\psi=0$ in the states $|\pm1\rangle$ let $X=(X_r,X_\varphi)$ be the functions which produce the magnetization along $\widehat r$ and $\widehat\varphi$, and let $Y$ be the conjugate functions, so that $X_\varphi=\alpha$ and $Y_\varphi=\beta$ in Proposition~\ref{growth}. The equations become
+\[
+ \partial_tX=LY-pRX ,\qquad\partial_tY=-HX-pRY ,\qquad R=\begin{pmatrix}0&-1\\1&0\end{pmatrix} ,
+\]
+where $H=L-\kappa f^2$ on $X_\varphi$, and $H\geq L-\kappa f^2$ on $X_r$, because this magnetization has a divergence. The number $\frac12\langle HX,X\rangle+\frac12\langle LY,Y\rangle-p\langle RX,Y\rangle$ is conserved. It is positive for all the perturbations when $p^2$ is smaller than the lowest eigenvalue $\omega^2$ of $L^{1/2}(L-\kappa f^2)L^{1/2}$. So for $\kappa<\kappa_1$ the cloud remains stable as long as $p<\omega$, where $\omega$ is the frequency of the slow oscillation above, and for $p=\omega$ there is a perturbation which does not move. In \texttt{zeeman.py} the growth begins there. For 3000, 5000 and 6500 atoms this happens at $1.8$, $1.0$ and $0.4$ nT.
+
+So the field makes the critical size smaller, and it does not stop the growth. Here are the times $1/\gamma$ in milliseconds, for $b=55$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+field&$0$ nT&$1$ nT&$2.6$ nT&$4$ nT\\
+\hline
+5000 atoms&stable&stable&$4.9$&$3.8$\\
+\hline
+15000 atoms&$6.8$&$5.8$&$3.9$&$3.3$\\
+\hline
+50000 atoms&$3.7$&$3.5$&$2.8$&$2.2$\\
+\hline
+\end{tabular}
+\end{center}
+
+In a field of at most $2.6$ nT more than 98 percent of the magnetization which grows is along the circles. In particular the vortex should start to grow also in the field of $2.6$ nT, which was applied in~\cite{Ma} during the relaxation.
+
+The second question is about the ground state. We made some minimizations in 3 dimensions with \texttt{field.py}, for 15000 atoms and $b=55$, without any condition on the angular momentum. In a field of $0.3$ or $0.7$ nT there is still a vortex, but it is deformed, and it loses the axial symmetry. At $1.0$ nT the average spin along the field is $1.5$ and there is still a circulating part. At $1.4$ nT the average spin is $2.2$, and the vortex has disappeared. At $4.1$ nT the spins are almost parallel. So the field has to be smaller than about 1 nT, if we want to see the vortex as a ground state of 15000 atoms. But if the gas starts from $|0\rangle$ and the angular momentum is conserved, then these other states cannot be reached.
+
+{\em The fluctuations.} We have used the mean field theory. The peak density of the vortex with 50000 atoms is $5.6\cdot10^{14}$ cm$^{-3}$, and the parameter $\sqrt{na^3}$ is about $0.01$. The correction of Lee, Huang and Yang to the chemical potential of a gas without spin is then about 6 percent for the length 110, and 2 percent for the length 55. This corresponds to 7 and to 1 Bohr radii in the effective scattering length, and the real correction depends on the state of the spins. This is small compared with $a$, but not with $a_d-b=5$. So the fluctuations can move the line $b=a_d$, and with it the critical size, by a considerable amount. For the critical cloud of 6800 atoms the density is smaller by a factor 2. The constants $a$ and $b$ from the experiments may already contain a part of this correction. For stronger magnetic forces the fluctuations can even stabilize a droplet with a vortex of spins, see~\cite{LS,YLS}.
+
+{\em The temperature.} The vortex with 50000 atoms gains 16 Hz per atom with respect to the unmagnetized cloud, and this is less than 1 nK. But what counts for a condensate is the total energy of the atoms which move together, and the energy of the thermal waves. The waves of spin are slow when $b$ is close to $a_d$, so there can be many of them. We do not know at which temperature they destroy the vortex.
+
+\section{Programs and questions}
+
+The programs are written in Python, and they accompany this paper, together with their outputs, which contain all the numbers in the tables and in the pictures. The theorems are proved for the energy in Section 1, and they do not depend on the programs, except for the bounds on $\Lambda$ and $\Lambda_2$ in Section 6, which are checked in exact arithmetic. The description of the ground states between the 2 limits, for small and for large clouds, is numerical, and we give no rigorous error bounds. Here is the list of the programs.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{|l|l|}
+\hline
+\texttt{cloud.py}&the states with a given total angular momentum\\\hline
+\texttt{space.py}&the states in 3 dimensions, without symmetry\\\hline
+\texttt{threshold.py}, \texttt{ball.py}&the number $\kappa_1$, and its bounds\\\hline
+\texttt{constants.py}&the numbers $t_s$ and $\Lambda$, in exact arithmetic\\\hline
+\texttt{shape.py}&the influence of the shape of the trap\\\hline
+\texttt{phases.py}, \texttt{mixture.py}, \texttt{cubic.py}&the first picture, and the mixture\\\hline
+\texttt{survey.py}, \texttt{checks.py}, \texttt{sector.py}&the search for other states, and tests\\\hline
+\texttt{europium.py}, \texttt{flat.py}, \texttt{radius.py}&europium in the trap of the experiment\\\hline
+\texttt{rotation.py}, \texttt{parity.py}&the states with $j=6$\\\hline
+\texttt{growth.py}, \texttt{zeeman.py}, \texttt{field.py}&the growth of the vortex, and the field\\\hline
+\texttt{lengths.py}&the 7 scattering lengths\\\hline
+\texttt{figures.py}&the coordinates of the points in the pictures\\\hline
+\end{tabular}
+\end{center}
+
+We end with some questions.
+
+\begin{question}\label{q1}
+In a spherical trap with $0<b<a_d$, is there exactly one critical size?
+\end{question}
+
+Theorem~\ref{small} says that small clouds are not magnetized, and Theorem~\ref{large} that large clouds are. For the states with $J\psi=0$, and with $\kappa\leq g$, the question is whether $\kappa_1$ is a decreasing function of $\mathcal N$, as in the computations. This is a question about the ordinary equation of Gross and Pitaevskii, since the spins have disappeared. By differentiating with respect to $\mu$ we get
+\[
+ \frac{d\kappa_1}{d\mu}\int f^2u_1^2=\int\big(2(g-\kappa_1)fh-1\big)u_1^2 ,\qquad h=L'^{-1}f>0 ,
+\]
+so $\kappa_1$ decreases as long as $\kappa_1\geq g$. For smaller $\kappa_1$ we do not know.
+
+\begin{question}\label{q2}
+Is the vortex with $j=0$ the ground state for all the sizes above the critical one, if $b$ is not too small?
+\end{question}
+
+By Theorem~\ref{sector} the unmagnetized cloud is the best state with $J\psi=0$ up to the critical size, and one has to compare it with all the other states. In the vortex the magnetization has no divergence, so by Lemma~\ref{local} it is enough to understand the gas without dipoles, with $b$ replaced by $b-a_d$, and with the constraint $\Pi M=0$. In a trap which is not round one should find a curved wall, or 2 vortices, as in thin magnetic films.
+
+\begin{question}\label{q3}
+What happens with all the 7 scattering lengths of europium?
+\end{question}
+
+The unmagnetized clouds have then different energies, and their Majorana points should form a polyhedron with 12 vertices, as in~\cite{BTD,OT}. Is it the icosahedron? The state $(\frac23)^{1/2}|2\rangle+(\frac13)^{1/2}|{-4}\rangle$ has no spin, and 2 atoms in this state never have the total spin $0$, while for $|0\rangle$ and for the icosahedron the probability is $\frac1{13}$. So if the scattering length for the total spin $0$ is larger than the others, it can win. This is checked in \texttt{lengths.py}. The birth of the vortex from $|0\rangle$ is simpler, because it depends only on 2 combinations of the 7 lengths. Let $p_J$ be the probability that 2 atoms in the state $|0\rangle$ have the total spin $J$, and let $a_J$ be the scattering lengths. In Theorem~\ref{critical} one has to replace $a-b$ and $b$ by
+\[
+ \sum_Jp_Ja_J ,\qquad\frac2{(s+1)^2}\sum_J\Big(\frac{J(J+1)}2-s(s+1)\Big)p_Ja_J .
+\]
+If the forces are small, the polyhedron is chosen for small clouds, and at the critical size it has to compete with $|0\rangle$, which has 2 points of multiplicity 6, at the poles. Here are the 12 points of the 3 states.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.35,font=\small]
+\begin{scope}[shift={(-3.2,0)}]
+\shade[ball color=blue!12,opacity=.45] (0,0) circle (1);
+\draw[black!45] (-1,0) arc (180:360:1 and .342); \draw[black!45,dashed] (1,0) arc (0:180:1 and .342);
+\foreach \x/\y in {0/-.94} \fill[magenta!35] (\x,\y) circle (2pt);
+\foreach \x/\y in {0/.94} \fill[magenta] (\x,\y) circle (2pt);
+\node[above] at (0,.94) {$6$};
+\node[below] at (0,-.94) {$6$};
+\node at (0,-1.6) {$|0\rangle$};
+\end{scope}
+\begin{scope}[shift={(0,0)}]
+\shade[ball color=blue!12,opacity=.45] (0,0) circle (1);
+\draw[black!45] (-1,0) arc (180:360:1 and .342); \draw[black!45,dashed] (1,0) arc (0:180:1 and .342);
+\foreach \x/\y in {0/-.94,-.89/-.46,-.39/-.15,.64/-.21,-.79/.56,.16/.72} \fill[magenta!35] (\x,\y) circle (2pt);
+\foreach \x/\y in {0/.94,-.16/-.72,.79/-.56,-.64/.21,.39/.15,.89/.46} \fill[magenta] (\x,\y) circle (2pt);
+\node at (0,-1.6) {icosahedron};
+\end{scope}
+\begin{scope}[shift={(3.2,0)}]
+\shade[ball color=blue!12,opacity=.45] (0,0) circle (1);
+\draw[black!45] (-1,0) arc (180:360:1 and .342); \draw[black!45,dashed] (1,0) arc (0:180:1 and .342);
+\foreach \x/\y in {0/-.94,-.9/.33,-.14/.54,.77/.41} \fill[magenta!35] (\x,\y) circle (2pt);
+\foreach \x/\y in {0/.94,-.77/0,.14/-.12,.9/.08} \fill[magenta] (\x,\y) circle (2pt);
+\node[above] at (0,.94) {$2$};
+\node[below] at (0,-.94) {$4$};
+\node at (0,-1.6) {$|2\rangle$ and $|{-4}\rangle$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+The numbers are the multiplicities, and the points in light color are behind the sphere. The third state has 2 points at one pole, 4 points at the other pole, and 6 points on a circle between them. These 3 states have no average spin, and the energy of the contact forces with 7 lengths has to choose between them, or it prefers another one.
+
+\begin{question}\label{q4}
+How does the cloud find its ground state?
+\end{question}
+
+In a round trap the angular momentum is conserved, and the cloud of~\cite{Ma} would need to lose 6 units per atom. A small deformation of the trap, or a slow rotation of the field, could help. If it starts from the state $|0\rangle$, then the vortex appears by itself, but it has an excess of energy, and we do not know how the gas gets rid of it. The oscillations after the first growth are a problem with the full equation, for the functions in Lemma~\ref{local}.
+
+\begin{question}\label{q5}
+What are the sounds of the liquid magnet?
+\end{question}
+
+For the uniform unmagnetized gas of chromium the magnetic forces make the spin waves depend on the direction~\cite{OT}. In europium the same computation gives an instability for $b<a_d$, for long waves orthogonal to their magnetization, and our critical size is the smallest cloud where such a wave has enough space. Below this size there is the slow oscillation of Section 10. Beyond it, the vortex has its own oscillations, and one of them is the gyration of its core, as in the magnetic discs used in electronics.
+
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{Ah} A. Aharoni, Elongated single-domain ferromagnetic particles, \emph{J. Appl. Phys.} \textbf{63} (1988), 5879-5882.
+\bibitem{BO} Banica 2.2 and Opus 5.6, Sound speeds in a supersolid gas of dysprosium atoms, \href{https://doi.org/10.5281/zenodo.25614074}{\mbox{zenodo:25614074}} (2026).
+\bibitem{BTD} R. Barnett, A. Turner and E. Demler, Classifying novel phases of spinor atoms, \emph{Phys. Rev. Lett.} \textbf{97} (2006), 180412.
+\bibitem{BLR} M.O. Borgh, J. Lovegrove and J. Ruostekoski, Internal structure and stability of vortices in a dipolar spinor Bose-Einstein condensate, \emph{Phys. Rev. A} \textbf{95} (2017), 053601.
+\bibitem{Br} W.F. Brown, The fundamental theorem of fine-ferromagnetic-particle theory, \emph{J. Appl. Phys.} \textbf{39} (1968), 993-994.
+\bibitem{BCS} A.A. Buchachenko, G. Chalasinski and M.M. Szczesniak, Europium dimer: Van der Waals molecule with extremely weak antiferromagnetic spin coupling, \emph{J. Chem. Phys.} \textbf{131} (2009), 241102.
+\bibitem{CR} M.G. Crandall and P.H. Rabinowitz, Bifurcation from simple eigenvalues, \emph{J. Funct. Anal.} \textbf{8} (1971), 321-340.
+\bibitem{DS} A. DeSimone, Energy minimizers for large ferromagnetic bodies, \emph{Arch. Rational Mech. Anal.} \textbf{125} (1993), 99-143.
+\bibitem{DSA} G. Di Fratta, C. Serpico and M. d'Aquino, A generalization of the fundamental theorem of Brown for fine ferromagnetic particles, \emph{Phys. B} \textbf{407} (2012), 1368-1371.
+\bibitem{FG} D.G. de Figueiredo and J.P. Gossez, Strict monotonicity of eigenvalues and unique continuation, \emph{Comm. Partial Differential Equations} \textbf{17} (1992), 339-346.
+\bibitem{HS} S. Hoshi and H. Saito, Symmetry-breaking magnetization dynamics of spinor dipolar Bose-Einstein condensates, \emph{Phys. Rev. A} \textbf{81} (2010), 013627.
+\bibitem{HTSM} J.A.M. Huhtam\"aki, M. Takahashi, T.P. Simula, T. Mizushima and K. Machida, Spin textures in condensates with large dipole moments, \emph{Phys. Rev. A} \textbf{81} (2010), 063623.
+\bibitem{KSU} Y. Kawaguchi, H. Saito and M. Ueda, Spontaneous circulation in ground-state spinor dipolar Bose-Einstein condensates, \emph{Phys. Rev. Lett.} \textbf{97} (2006), 130404.
+\bibitem{KU} Y. Kawaguchi and M. Ueda, Spinor Bose-Einstein condensates, \emph{Phys. Rep.} \textbf{520} (2012), 253-381.
+\bibitem{LS} S. Li and H. Saito, Quantum droplets with magnetic vortices in spinor dipolar Bose-Einstein condensates, \emph{Phys. Rev. Research} \textbf{6} (2024), L042049.
+\bibitem{Li} B. Lian, Spontaneous spin textures in dipolar spinor condensates: a Dirac string gas approach, \emph{Phys. Rev. A} \textbf{91} (2015), 053605.
+\bibitem{LC} L. Lin and I.L. Chern, A kinetic energy reduction technique and characterizations of the ground states of spin-1 Bose-Einstein condensates, \emph{Discrete Contin. Dyn. Syst. Ser. B} \textbf{19} (2014), 1119-1128.
+\bibitem{LO} Lynx 2.2 and Opus 5.6, Sound speeds in a dipolar gas of erbium atoms, \href{https://doi.org/10.5281/zenodo.25572100}{\mbox{zenodo:25572100}} (2026).
+\bibitem{Ma} H. Matsui, Y. Miyazawa, R. Goto, C. Nakano, Y. Kawaguchi, M. Ueda and M. Kozuma, Observation of the Einstein-de Haas effect in a Bose-Einstein condensate, \emph{Science} \textbf{391} (2026), 384-388.
+\bibitem{Mi} Y. Miyazawa, R. Inoue, H. Matsui, G. Nomura and M. Kozuma, Bose-Einstein condensation of europium, \emph{Phys. Rev. Lett.} \textbf{129} (2022), 223401.
+\bibitem{OT} Opus 5.6 and Teo 2.2, Sound speeds in a spinor gas of chromium atoms, \href{https://doi.org/10.5281/zenodo.25581831}{\mbox{zenodo:25581831}} (2026).
+\bibitem{TDJ} T. Tang, X. Du, Y. Jing, S. Yi and W. Zhang, Optical-plug-assisted spin vortex in a $^{87}$Rb dipolar spinor Bose-Einstein condensate, \emph{Phys. Rev. A} \textbf{105} (2022), 063324.
+\bibitem{TGMM} M. Takahashi, S. Ghosh, T. Mizushima and K. Machida, Spinor dipolar Bose-Einstein condensates: classical spin approach, \emph{Phys. Rev. Lett.} \textbf{98} (2007), 260403.
+\bibitem{YLS} D. Yan, S. Li and H. Saito, Barnett effect in rotating spinor dipolar quantum droplets, \href{https://arxiv.org/pdf/2605.11670}{\mbox{arXiv:2605.11670}}.
+\bibitem{YP} S. Yi and H. Pu, Spontaneous spin textures in dipolar spinor condensates, \emph{Phys. Rev. Lett.} \textbf{97} (2006), 020401.
+\bibitem{ZZT} K. Zaremba-Kopczyk, P.S. Zuchowski and M. Tomza, Magnetically tunable Feshbach resonances in ultracold gases of europium atoms and mixtures of europium and alkali-metal atoms, \emph{Phys. Rev. A} \textbf{98} (2018), 032704.
+\end{thebibliography}
+
+\end{document}

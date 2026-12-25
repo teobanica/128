@@ -1,0 +1,31 @@
+x 0.05  flower ends at b = 0.00638 (b/x 0.1275)   magnetization vanishes at b = 0.00666 (b/x 0.1332)   distance/x^2 0.1145
+x 0.10  flower ends at b = 0.01178 (b/x 0.1178)   magnetization vanishes at b = 0.01281 (b/x 0.1281)   distance/x^2 0.1029
+x 0.25  flower ends at b = 0.02386 (b/x 0.0954)   magnetization vanishes at b = 0.02904 (b/x 0.1161)   distance/x^2 0.0828
+x 0.50  flower ends at b = 0.03561 (b/x 0.0712)   magnetization vanishes at b = 0.05122 (b/x 0.1024)   distance/x^2 0.0624
+x 0.75  flower ends at b = 0.04155 (b/x 0.0554)   magnetization vanishes at b = 0.06976 (b/x 0.0930)   distance/x^2 0.0501
+x 1.00  flower ends at b = 0.04409 (b/x 0.0441)   magnetization vanishes at b = 0.08606 (b/x 0.0861)   distance/x^2 0.0420
+x 1.50  flower ends at b = 0.04318 (b/x 0.0288)   magnetization vanishes at b = 0.11475 (b/x 0.0765)   distance/x^2 0.0318
+x 2.00  flower ends at b = 0.03743 (b/x 0.0187)   magnetization vanishes at b = 0.14068 (b/x 0.0703)   distance/x^2 0.0258
+x 2.35  flower ends at b = 0.03151 (b/x 0.0134)   magnetization vanishes at b = 0.15808 (b/x 0.0673)   distance/x^2 0.0229
+x 2.70  flower ends at b = 0.02435 (b/x 0.0090)
+x 3.00  flower ends at b = 0.01739 (b/x 0.0058)
+x 3.30  flower ends at b = 0.00976 (b/x 0.0030)
+x 3.60  flower ends at b = 0.00152 (b/x 0.0004)
+mixture/vortex x 2.35 b 0.1564  spin there 0.627
+mixture/vortex x 2.50 b 0.1475  spin there 1.964
+mixture/vortex x 2.70 b 0.1222  spin there 3.262
+mixture/vortex x 3.00 b 0.0847  spin there 4.398
+mixture/vortex x 3.30 b 0.0480  spin there 5.179
+mixture/vortex x 3.60 b 0.0120  spin there 5.785
+x 2, b 0.030: spin 5.996  M2 1.0000  E-E0 -1.87e-02
+x 2, b 0.040: spin 5.911  M2 0.9766  E-E0 -1.56e-02
+x 2, b 0.050: spin 5.572  M2 0.8848  E-E0 -1.27e-02
+x 2, b 0.060: spin 5.219  M2 0.7918  E-E0 -1.01e-02
+x 2, b 0.070: spin 4.851  M2 0.6977  E-E0 -7.79e-03
+x 2, b 0.080: spin 4.463  M2 0.6025  E-E0 -5.76e-03
+x 2, b 0.090: spin 4.050  M2 0.5061  E-E0 -4.04e-03
+x 2, b 0.100: spin 3.602  M2 0.4085  E-E0 -2.61e-03
+x 2, b 0.110: spin 3.105  M2 0.3098  E-E0 -1.49e-03
+x 2, b 0.120: spin 2.530  M2 0.2100  E-E0 -6.82e-04
+x 2, b 0.130: spin 1.805  M2 0.1091  E-E0 -1.83e-04
+x 2, b 0.140: spin 0.452  M2 0.0070  E-E0 -7.48e-07

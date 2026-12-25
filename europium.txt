@@ -1,0 +1,49 @@
+moment 6.9769 muB, dipolar length 59.43 a0
+l = 0.7803 um, ad/l = 0.004069
+b =  0.0 a0: critical number 436, chemical potential 2.979; formula 329, 2.262
+b =  5.0 a0: critical number 478, chemical potential 3.019; formula 363, 2.308
+b = 10.0 a0: critical number 528, chemical potential 3.067; formula 404, 2.363
+b = 15.0 a0: critical number 591, chemical potential 3.123; formula 455, 2.427
+b = 20.0 a0: critical number 669, chemical potential 3.192; formula 520, 2.506
+b = 25.0 a0: critical number 772, chemical potential 3.278; formula 605, 2.603
+b = 30.0 a0: critical number 911, chemical potential 3.389; formula 723, 2.728
+b = 35.0 a0: critical number 1109, chemical potential 3.537; formula 894, 2.894
+b = 40.0 a0: critical number 1415, chemical potential 3.747; formula 1161, 3.125
+b = 45.0 a0: critical number 1944, chemical potential 4.068; formula 1633, 3.478
+b = 48.0 a0: critical number 2494, chemical potential 4.362; formula 2133, 3.797
+b = 50.0 a0: critical number 3064, chemical potential 4.636; formula 2657, 4.092
+b = 52.0 a0: critical number 3950, chemical potential 5.016; formula 3482, 4.498
+b = 54.0 a0: critical number 5502, chemical potential 5.587; formula 4945, 5.104
+b = 55.0 a0: critical number 6802, chemical potential 6.002; formula 6183, 5.541
+b = 56.0 a0: critical number 8836, chemical potential 6.574; formula 8134, 6.138
+b = 57.0 a0: critical number 12419, chemical potential 7.424; formula 11600, 7.022
+b = 58.0 a0: critical number 20174, chemical potential 8.875; formula 19165, 8.519
+b = 58.5 a0: critical number 28555, chemical potential 10.116; formula 27392, 9.789
+ad = 59.0 a0, b = 55 a0: critical number 8867
+ad = 59.4 a0, b = 55 a0: critical number 7916
+ad = 59.5 a0, b = 55 a0: critical number 7707
+ad = 60.0 a0, b = 55 a0: critical number 6802
+ad = 60.5 a0, b = 55 a0: critical number 6077
+ad = 61.0 a0, b = 55 a0: critical number 5485
+b = 0 a0, N =   1000: E = 2.9156, unmagnetized 3.0036, effective length 99.25 a0, M2 0.5394, longitudinal 4.6e-18, sizes 1.052 0.863, max density 0.153, populations 0.000 0.000 0.000 0.000 0.008 0.145 0.695
+b = 0 a0, N =   2000: E = 3.4476, unmagnetized 3.7247, effective length 86.51 a0, M2 0.7346, longitudinal 5.2e-18, sizes 1.159 0.926, max density 0.227, populations 0.000 0.000 0.000 0.001 0.025 0.199 0.549
+b = 0 a0, N =   3000: E = 3.8329, unmagnetized 4.2670, effective length 80.00 a0, M2 0.8049, longitudinal 8.0e-18, sizes 1.229 0.976, max density 0.282, populations 0.000 0.000 0.000 0.003 0.038 0.214 0.489
+b = 0 a0, N =   5000: E = 4.4208, unmagnetized 5.1051, effective length 73.14 a0, M2 0.8670, longitudinal 1.1e-17, sizes 1.326 1.051, max density 0.365, populations 0.000 0.000 0.000 0.007 0.055 0.224 0.429
+b = 0 a0, N =   7000: E = 4.8838, unmagnetized 5.7676, effective length 69.39 a0, M2 0.8967, longitudinal 1.2e-17, sizes 1.397 1.110, max density 0.429, populations 0.000 0.000 0.001 0.010 0.065 0.226 0.397
+b = 0 a0, N =  10000: E = 5.4526, unmagnetized 6.5815, effective length 66.01 a0, M2 0.9211, longitudinal 2.0e-17, sizes 1.478 1.179, max density 0.509, populations 0.000 0.000 0.001 0.014 0.075 0.226 0.368
+b = 0 a0, N =  20000: E = 6.8383, unmagnetized 8.5571, effective length 60.92 a0, M2 0.9535, longitudinal 1.2e-17, sizes 1.659 1.335, max density 0.699, populations 0.000 0.000 0.003 0.022 0.090 0.222 0.325
+b = 0 a0, N =  50000: E = 9.4180, unmagnetized 12.2051, effective length 56.45 a0, M2 0.9772, longitudinal 3.3e-17, sizes 1.947 1.590, max density 1.051, populations 0.000 0.001 0.007 0.033 0.103 0.214 0.286
+b = 0 a0, N = 100000: E = 12.1419, unmagnetized 16.0253, effective length 54.27 a0, M2 0.9868, longitudinal 5.6e-17, sizes 2.210 1.822, max density 1.418, populations 0.000 0.001 0.009 0.039 0.110 0.208 0.266
+b = 0 a0, N = 200000: E = 15.7691, unmagnetized 21.0811, effective length 52.80 a0, M2 0.9924, longitudinal 2.9e-19, sizes 2.517 2.091, max density 1.909, populations 0.000 0.002 0.011 0.044 0.114 0.204 0.252
+b = 0 a0, N = 500000: E = 22.4520, unmagnetized 30.3436, effective length 51.57 a0, M2 0.9963, longitudinal 2.0e-17, sizes 3.001 2.511, max density 2.811, populations 0.000 0.002 0.013 0.048 0.117 0.200 0.241
+b = 55 a0, N =   1000: E = 2.4909, unmagnetized 2.4909, effective length 55.00 a0, M2 0.0000, longitudinal 4.2e-18, sizes 0.952 0.840, max density 0.232, populations 0.000 0.000 0.000 0.000 0.000 0.000 1.000
+b = 55 a0, N =   2000: E = 3.0036, unmagnetized 3.0036, effective length 55.00 a0, M2 0.0000, longitudinal 4.0e-18, sizes 1.060 0.925, max density 0.312, populations 0.000 0.000 0.000 0.000 0.000 0.000 1.000
+b = 55 a0, N =   3000: E = 3.3965, unmagnetized 3.3965, effective length 55.00 a0, M2 0.0000, longitudinal 6.4e-17, sizes 1.135 0.985, max density 0.367, populations 0.000 0.000 0.000 0.000 0.000 0.000 1.000
+b = 55 a0, N =   5000: E = 4.0109, unmagnetized 4.0109, effective length 55.00 a0, M2 0.0000, longitudinal 5.6e-18, sizes 1.242 1.071, max density 0.449, populations 0.000 0.000 0.000 0.000 0.000 0.000 1.000
+b = 55 a0, N =   7000: E = 4.5004, unmagnetized 4.5005, effective length 55.00 a0, M2 0.0232, longitudinal 4.5e-17, sizes 1.320 1.134, max density 0.512, populations 0.000 0.000 0.000 0.000 0.000 0.006 0.989
+b = 55 a0, N =  10000: E = 5.0985, unmagnetized 5.1051, effective length 54.80 a0, M2 0.2585, longitudinal 3.3e-17, sizes 1.411 1.200, max density 0.579, populations 0.000 0.000 0.000 0.000 0.001 0.066 0.866
+b = 55 a0, N =  20000: E = 6.5349, unmagnetized 6.5815, effective length 53.96 a0, M2 0.5376, longitudinal 2.4e-17, sizes 1.607 1.354, max density 0.745, populations 0.000 0.000 0.000 0.000 0.009 0.148 0.687
+b = 55 a0, N =  50000: E = 9.1768, unmagnetized 9.3236, effective length 52.78 a0, M2 0.7388, longitudinal 7.8e-18, sizes 1.912 1.605, max density 1.084, populations 0.000 0.000 0.000 0.002 0.030 0.203 0.529
+b = 55 a0, N = 100000: E = 11.9442, unmagnetized 12.2051, effective length 52.04 a0, M2 0.8312, longitudinal 1.1e-17, sizes 2.184 1.834, max density 1.448, populations 0.000 0.000 0.000 0.006 0.051 0.220 0.446
+b = 55 a0, N = 200000: E = 15.6104, unmagnetized 16.0253, effective length 51.46 a0, M2 0.8931, longitudinal 1.1e-17, sizes 2.498 2.100, max density 1.934, populations 0.000 0.000 0.001 0.013 0.070 0.224 0.383
+b = 55 a0, N = 500000: E = 22.3363, unmagnetized 23.0330, effective length 50.90 a0, M2 0.9436, longitudinal 4.1e-17, sizes 2.990 2.517, max density 2.828, populations 0.000 0.000 0.004 0.023 0.091 0.220 0.324

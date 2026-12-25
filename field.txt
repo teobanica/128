@@ -1,0 +1,9 @@
+p = 1 corresponds to 6.759 nT
+N 15000 field 0.00 nT  lowest with symmetry: J=0 5.88951 J=1 5.93576   3D: 5.88952 spin 0.00 M2 0.442; 5.89183 spin 0.00 M2 0.424
+N 15000 field 0.34 nT  lowest with symmetry: J=0 5.88765 J=1 5.89311   3D: 5.88202 spin 0.43 M2 0.401; 5.88129 spin 0.42 M2 0.408
+N 15000 field 0.68 nT  lowest with symmetry: J=1 5.84653 J=0 5.88195   3D: 5.84897 spin 1.01 M2 0.353; 5.84632 spin 0.94 M2 0.425
+N 15000 field 1.01 nT  lowest with symmetry: J=1 5.79627 J=2 5.80561   3D: 5.78508 spin 1.55 M2 0.347; 5.78704 spin 1.54 M2 0.323
+N 15000 field 1.35 nT  lowest with symmetry: J=2 5.70888 J=1 5.74230   3D: 5.69749 spin 2.20 M2 0.101; 5.69732 spin 2.21 M2 0.123
+N 15000 field 2.03 nT  lowest with symmetry: J=3 5.45566 J=4 5.46845   3D: 5.41936 spin 3.35 M2 0.295; 5.41973 spin 3.35 M2 0.245
+N 15000 field 3.04 nT  lowest with symmetry: J=5 4.80354 J=6 4.83841   3D: 4.79255 spin 4.96 M2 0.629; 4.79255 spin 4.96 M2 0.629
+N 15000 field 4.06 nT  lowest with symmetry: J=6 3.96056 J=5 4.04985   3D: 3.96091 spin 5.88 M2 0.999; 3.96091 spin 5.88 M2 0.999

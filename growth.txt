@@ -1,0 +1,25 @@
+b = 55 a0, N =   3000  omega^2 = +0.0740  stable, frequency 29.9 Hz, field 1.84 nT   odd in z: stable, frequency 103.1 Hz, field 6.34 nT
+b = 55 a0, N =   5000  omega^2 = +0.0236  stable, frequency 16.9 Hz, field 1.04 nT   odd in z: stable, frequency 82.9 Hz, field 5.09 nT
+b = 55 a0, N =   6500  omega^2 = +0.0032  stable, frequency 6.2 Hz, field 0.38 nT   odd in z: stable, frequency 72.8 Hz, field 4.47 nT
+b = 55 a0, N =   7000  omega^2 = -0.0020  growth time 1/gamma = 32.48 ms   odd in z: stable, frequency 70.0 Hz, field 4.30 nT
+b = 55 a0, N =   8000  omega^2 = -0.0108  growth time 1/gamma = 13.93 ms   odd in z: stable, frequency 64.9 Hz, field 3.99 nT
+b = 55 a0, N =  10000  omega^2 = -0.0241  growth time 1/gamma = 9.33 ms   odd in z: stable, frequency 56.4 Hz, field 3.46 nT
+b = 55 a0, N =  15000  omega^2 = -0.0447  growth time 1/gamma = 6.84 ms   odd in z: stable, frequency 40.3 Hz, field 2.48 nT
+b = 55 a0, N =  20000  omega^2 = -0.0580  growth time 1/gamma = 6.01 ms   odd in z: stable, frequency 27.2 Hz, field 1.67 nT
+b = 55 a0, N =  30000  omega^2 = -0.0792  growth time 1/gamma = 5.14 ms   odd in z: growth time 1/gamma = 9.32 ms
+b = 55 a0, N =  50000  omega^2 = -0.1532  growth time 1/gamma = 3.70 ms   odd in z: growth time 1/gamma = 4.28 ms
+b = 55 a0, N = 100000  omega^2 = -0.4648  growth time 1/gamma = 2.12 ms   odd in z: growth time 1/gamma = 2.62 ms
+b = 0 a0, N =   3000  omega^2 = -1.2079  growth time 1/gamma = 1.32 ms   odd in z: growth time 1/gamma = 1.67 ms
+b = 0 a0, N =   5000  omega^2 = -2.5777  growth time 1/gamma = 0.90 ms   odd in z: growth time 1/gamma = 1.11 ms
+b = 0 a0, N =   6500  omega^2 = -3.4801  growth time 1/gamma = 0.78 ms   odd in z: growth time 1/gamma = 0.90 ms
+b = 0 a0, N =   7000  omega^2 = -3.7680  growth time 1/gamma = 0.75 ms   odd in z: growth time 1/gamma = 0.85 ms
+b = 0 a0, N =   8000  omega^2 = -4.3342  growth time 1/gamma = 0.69 ms   odd in z: growth time 1/gamma = 0.78 ms
+b = 0 a0, N =  10000  omega^2 = -5.4458  growth time 1/gamma = 0.62 ms   odd in z: growth time 1/gamma = 0.67 ms
+b = 0 a0, N =  15000  omega^2 = -8.1175  growth time 1/gamma = 0.51 ms   odd in z: growth time 1/gamma = 0.54 ms
+b = 0 a0, N =  20000  omega^2 = -10.6479  growth time 1/gamma = 0.44 ms   odd in z: growth time 1/gamma = 0.46 ms
+b = 0 a0, N =  30000  omega^2 = -15.4346  growth time 1/gamma = 0.37 ms   odd in z: growth time 1/gamma = 0.38 ms
+b = 0 a0, N =  50000  omega^2 = -24.3079  growth time 1/gamma = 0.29 ms   odd in z: growth time 1/gamma = 0.30 ms
+b = 0 a0, N = 100000  omega^2 = -44.2790  growth time 1/gamma = 0.22 ms   odd in z: growth time 1/gamma = 0.22 ms
+% frequency (below the critical number) and growth rate (above), in Hz, for b = 55 a0, against the number of atoms in thousands
+frequency (1.5,45.42) (2,39.07) (2.5,34.08) (3,29.93) (3.5,26.3) (4,23) (4.5,19.91) (5,16.9) (5.5,13.83) (6,10.49) (6.4,7.235) (6.7,3.577) (6.8,0.4859)
+rate (6.9,3.469) (7,4.901) (7.3,7.641) (7.7,10.04) (8.2,12.22) (9,14.76) (10,17.06) (11,18.82) (12,20.22) (13.5,21.91) (15,23.26)

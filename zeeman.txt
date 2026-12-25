@@ -1,0 +1,24 @@
+cut 20  N   5000  field 0.0 nT   no growth
+cut 20  N   5000  field 1.0 nT   no growth
+cut 20  N   5000  field 2.6 nT   growth time 4.94 ms, circulating part of the magnetization 0.9846
+cut 20  N   5000  field 4.0 nT   growth time 3.75 ms, circulating part of the magnetization 0.9284
+cut 20  N  15000  field 0.0 nT   growth time 6.84 ms, circulating part of the magnetization 1.0000
+cut 20  N  15000  field 1.0 nT   growth time 5.76 ms, circulating part of the magnetization 0.9989
+cut 20  N  15000  field 2.6 nT   growth time 3.90 ms, circulating part of the magnetization 0.9831
+cut 20  N  15000  field 4.0 nT   growth time 3.29 ms, circulating part of the magnetization 0.9461
+cut 20  N  50000  field 0.0 nT   growth time 3.70 ms, circulating part of the magnetization 1.0000
+cut 20  N  50000  field 1.0 nT   growth time 3.49 ms, circulating part of the magnetization 0.9998
+cut 20  N  50000  field 2.6 nT   growth time 2.77 ms, circulating part of the magnetization 0.9989
+cut 20  N  50000  field 4.0 nT   growth time 2.20 ms, circulating part of the magnetization 0.9980
+cut 26  N   5000  field 0.0 nT   no growth
+cut 26  N   5000  field 1.0 nT   no growth
+cut 26  N   5000  field 2.6 nT   growth time 4.94 ms, circulating part of the magnetization 0.9846
+cut 26  N   5000  field 4.0 nT   growth time 3.75 ms, circulating part of the magnetization 0.9284
+cut 26  N  15000  field 0.0 nT   growth time 6.84 ms, circulating part of the magnetization 1.0000
+cut 26  N  15000  field 1.0 nT   growth time 5.76 ms, circulating part of the magnetization 0.9989
+cut 26  N  15000  field 2.6 nT   growth time 3.90 ms, circulating part of the magnetization 0.9831
+cut 26  N  15000  field 4.0 nT   growth time 3.29 ms, circulating part of the magnetization 0.9461
+cut 26  N  50000  field 0.0 nT   growth time 3.70 ms, circulating part of the magnetization 1.0000
+cut 26  N  50000  field 1.0 nT   growth time 3.49 ms, circulating part of the magnetization 0.9998
+cut 26  N  50000  field 2.6 nT   growth time 2.77 ms, circulating part of the magnetization 0.9989
+cut 26  N  50000  field 4.0 nT   growth time 2.20 ms, circulating part of the magnetization 0.9980

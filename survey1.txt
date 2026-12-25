@@ -1,0 +1,31 @@
+x  1.0 b -0.1  known: flower 1.987812   3D: 1.987813 from 'random' (spin 5.999 M2 1.000 long 0.2909)  difference +1.4e-06
+x  1.0 b +0.1  known: vortex 1.980502   3D: 1.980504 from 'loop' (spin 0.000 M2 0.000 long 0.0000)  difference +1.8e-06
+x  1.0 b +0.3  known: vortex 1.937339   3D: 1.937341 from 'inner' (spin 0.000 M2 0.000 long 0.0000)  difference +2.1e-06
+x  1.0 b +0.7  known: vortex 1.844481   3D: 1.844482 from 'loop' (spin 0.000 M2 0.000 long 0.0000)  difference +1.8e-06
+x  2.0 b -0.5  known: flower 2.298039   3D: 2.298049 from 'random' (spin 5.996 M2 1.000 long 0.2755)  difference +1.0e-05
+x  2.0 b +0.0  known: flower 2.298039   3D: 2.298049 from 'random' (spin 5.996 M2 1.000 long 0.2755)  difference +1.0e-05
+x  2.0 b +0.2  known: vortex 2.262653   3D: 2.262655 from 'mixture' (spin 0.000 M2 0.000 long 0.0000)  difference +1.3e-06
+x  2.0 b +0.5  known: vortex 2.160689   3D: 2.160689 from 'mixture with loop' (spin 0.000 M2 0.000 long 0.0000)  difference +3.9e-07
+x  2.0 b +0.9  known: vortex 2.008250   3D: 2.008251 from 'loop' (spin 0.000 M2 0.000 long 0.0000)  difference +1.6e-06
+x  3.0 b -0.1  known: flower 2.542067   3D: 2.542080 from 'random' (spin 5.993 M2 1.000 long 0.2664)  difference +1.3e-05
+x  3.0 b +0.1  known: vortex 2.532419   3D: 2.532427 from 'loop' (spin 0.000 M2 0.252 long 0.0000)  difference +8.1e-06
+x  3.0 b +0.3  known: vortex 2.462684   3D: 2.462691 from 'loop' (spin 0.000 M2 0.029 long 0.0000)  difference +7.2e-06
+x  3.0 b +0.7  known: vortex 2.284163   3D: 2.284165 from 'random' (spin 0.000 M2 0.000 long 0.0000)  difference +1.8e-06
+x  4.0 b -0.5  known: flower 2.748415   3D: 2.748425 from 'random' (spin 5.989 M2 1.000 long 0.2599)  difference +1.0e-05
+x  4.0 b +0.0  known: vortex 2.739361   3D: 2.739371 from 'loop' (spin 0.000 M2 0.479 long 0.0000)  difference +1.1e-05
+x  4.0 b +0.2  known: vortex 2.683480   3D: 2.683490 from 'inner' (spin 0.000 M2 0.352 long 0.0000)  difference +1.0e-05
+x  4.0 b +0.5  known: vortex 2.561229   3D: 2.561240 from 'mixture' (spin 0.000 M2 0.000 long 0.0000)  difference +1.0e-05
+x  4.0 b +0.9  known: vortex 2.336341   3D: 2.336345 from 'mixture' (spin 0.000 M2 0.000 long 0.0000)  difference +3.2e-06
+x  6.0 b -0.1  known: vortex 3.040578   3D: 3.040581 from 'mixture with loop' (spin 0.000 M2 0.658 long 0.0000)  difference +2.8e-06
+x  6.0 b +0.1  known: vortex 2.994684   3D: 2.994686 from 'loop' (spin 0.000 M2 0.587 long 0.0000)  difference +2.0e-06
+x  6.0 b +0.3  known: vortex 2.937001   3D: 2.937002 from 'mixture' (spin 0.000 M2 0.478 long 0.0000)  difference +1.4e-06
+x  6.0 b +0.7  known: vortex 2.740039   3D: 2.740040 from 'loop' (spin 0.000 M2 0.000 long 0.0000)  difference +7.3e-07
+x 10.0 b -0.5  known: vortex 3.519085   3D: 3.519095 from 'loop' (spin 0.000 M2 0.830 long 0.0000)  difference +1.0e-05
+x 10.0 b +0.0  known: vortex 3.434600   3D: 3.434609 from 'inner' (spin 0.000 M2 0.747 long 0.0000)  difference +8.9e-06
+x 10.0 b +0.2  known: vortex 3.388034   3D: 3.388042 from 'mixture' (spin 0.000 M2 0.689 long 0.0000)  difference +8.4e-06
+x 10.0 b +0.5  known: vortex 3.290689   3D: 3.290697 from 'loop' (spin 0.000 M2 0.523 long 0.0000)  difference +7.4e-06
+x 10.0 b +0.9  known: vortex 3.008070   3D: 3.008073 from 'random' (spin 0.000 M2 0.000 long 0.0000)  difference +2.8e-06
+x 20.0 b -0.1  known: vortex 4.171116   3D: 4.171122 from 'polarized' (spin 0.000 M2 0.863 long 0.0000)  difference +6.6e-06
+x 20.0 b +0.1  known: vortex 4.134398   3D: 4.134404 from 'loop' (spin 0.000 M2 0.833 long 0.0000)  difference +6.1e-06
+x 20.0 b +0.3  known: vortex 4.088326   3D: 4.088331 from 'random' (spin 0.000 M2 0.787 long 0.0000)  difference +5.8e-06
+x 20.0 b +0.7  known: vortex 3.936860   3D: 3.936865 from 'loop' (spin 0.000 M2 0.547 long 0.0000)  difference +4.9e-06
